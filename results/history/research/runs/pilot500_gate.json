@@ -1,0 +1,285 @@
+{
+ "note": "written by runs/v9_dev/pilot500_gate.py; do not edit by hand",
+ "cells": {
+  "llama_musique": {
+   "n": 500,
+   "v9": {
+    "cascade_em": 0.42,
+    "cascade_f1": 0.5227851370851371,
+    "selfask_em": 0.368,
+    "single_em": 0.264,
+    "tokens_mean": 16262.28,
+    "tokens_p90": 24812,
+    "tokens_max": 32108,
+    "llm_calls_mean": 6.188,
+    "marker_compliance": 0.982,
+    "c1_triggered": 4,
+    "c1_ok": 3,
+    "routes": {
+     "arbiter": 100,
+     "agreement_exact": 119,
+     "agreement_exact_unproven": 10,
+     "only_one_passes": 156,
+     "traceable_or_default": 44,
+     "none_passes": 38,
+     "agreement_containment": 30,
+     "single_abstained": 3
+    },
+    "errors": 0
+   },
+   "v9_cascade_minus_selfask": {
+    "diff": 5.2,
+    "lo": 3.2,
+    "hi": 7.3999999999999995,
+    "better": 28,
+    "worse": 2,
+    "mcnemar_p": 8.67992639541626e-07
+   },
+   "cascade_vs_selfask_by_route": {
+    "arbiter loss": 2,
+    "only_one_passes gain": 16,
+    "none_passes gain": 4,
+    "arbiter gain": 7,
+    "single_abstained gain": 1
+   },
+   "r2_minus_v9": {
+    "diff": -1.0,
+    "lo": -2.0,
+    "hi": -0.2,
+    "better": 0,
+    "worse": 5,
+    "mcnemar_p": 0.0625
+   },
+   "v8": {
+    "cascade_em": 0.404,
+    "cascade_f1": 0.5047614718614719,
+    "selfask_em": 0.368,
+    "single_em": 0.24,
+    "tokens_mean": 16279.716,
+    "tokens_p90": 24828,
+    "tokens_max": 32108,
+    "llm_calls_mean": 6.23,
+    "marker_compliance": 0.0,
+    "c1_triggered": 0,
+    "c1_ok": 0,
+    "routes": {
+     "only_one_passes": 150,
+     "agreement": 159,
+     "arbiter": 102,
+     "traceable_or_default": 48,
+     "none_passes": 41
+    },
+    "errors": 0
+   },
+   "v9_minus_v8": {
+    "diff": 1.6,
+    "lo": -0.4,
+    "hi": 3.8,
+    "better": 18,
+    "worse": 10,
+    "mcnemar_p": 0.1849333420395851
+   },
+   "criterion": {
+    "measure": "v9 - v8",
+    "value": 1.6,
+    "accuracy_holds": true,
+    "tokens_hold": true
+   }
+  },
+  "llama_2wiki": {
+   "n": 500,
+   "v9": {
+    "cascade_em": 0.794,
+    "cascade_f1": 0.8400952380952381,
+    "selfask_em": 0.76,
+    "single_em": 0.512,
+    "tokens_mean": 12104.086,
+    "tokens_p90": 16894,
+    "tokens_max": 23619,
+    "llm_calls_mean": 5.152,
+    "marker_compliance": 0.992,
+    "c1_triggered": 2,
+    "c1_ok": 2,
+    "routes": {
+     "arbiter": 73,
+     "only_one_passes": 128,
+     "agreement_exact": 244,
+     "none_passes": 13,
+     "agreement_exact_unproven": 4,
+     "agreement_containment": 24,
+     "single_abstained": 5,
+     "traceable_or_default": 9
+    },
+    "errors": 0
+   },
+   "v9_cascade_minus_selfask": {
+    "diff": 3.4000000000000004,
+    "lo": 1.2,
+    "hi": 5.6000000000000005,
+    "better": 24,
+    "worse": 7,
+    "mcnemar_p": 0.003326892852783203
+   },
+   "cascade_vs_selfask_by_route": {
+    "none_passes gain": 3,
+    "arbiter gain": 16,
+    "arbiter loss": 7,
+    "only_one_passes gain": 5
+   },
+   "r2_minus_v9": {
+    "diff": -0.2,
+    "lo": -0.6,
+    "hi": 0.0,
+    "better": 0,
+    "worse": 1,
+    "mcnemar_p": 1.0
+   },
+   "v8": {
+    "cascade_em": 0.784,
+    "cascade_f1": 0.8346460317460318,
+    "selfask_em": 0.76,
+    "single_em": 0.522,
+    "tokens_mean": 12121.432,
+    "tokens_p90": 16567,
+    "tokens_max": 23619,
+    "llm_calls_mean": 5.188,
+    "marker_compliance": 0.0,
+    "c1_triggered": 0,
+    "c1_ok": 0,
+    "routes": {
+     "arbiter": 78,
+     "only_one_passes": 122,
+     "agreement": 274,
+     "none_passes": 17,
+     "traceable_or_default": 9
+    },
+    "errors": 0
+   },
+   "v9_minus_v8": {
+    "diff": 1.0,
+    "lo": -0.8,
+    "hi": 2.8000000000000003,
+    "better": 12,
+    "worse": 7,
+    "mcnemar_p": 0.359283447265625
+   },
+   "criterion": {
+    "measure": "v9 - v8",
+    "value": 1.0,
+    "accuracy_holds": true,
+    "tokens_hold": true
+   }
+  },
+  "qwen_musique": {
+   "n": 500,
+   "v9": {
+    "cascade_em": 0.386,
+    "cascade_f1": 0.4890720659278204,
+    "selfask_em": 0.348,
+    "single_em": 0.186,
+    "tokens_mean": 17004.944,
+    "tokens_p90": 25708,
+    "tokens_max": 36685,
+    "llm_calls_mean": 6.222,
+    "marker_compliance": 0.678,
+    "c1_triggered": 111,
+    "c1_ok": 79,
+    "routes": {
+     "arbiter": 70,
+     "agreement_exact": 84,
+     "only_one_passes": 203,
+     "agreement_exact_unproven": 4,
+     "none_passes": 40,
+     "agreement_containment": 40,
+     "single_abstained": 27,
+     "traceable_or_default": 32
+    },
+    "errors": 0
+   },
+   "v9_cascade_minus_selfask": {
+    "diff": 3.8,
+    "lo": 1.7999999999999998,
+    "hi": 5.800000000000001,
+    "better": 22,
+    "worse": 3,
+    "mcnemar_p": 0.00015652179718017578
+   },
+   "cascade_vs_selfask_by_route": {
+    "only_one_passes gain": 16,
+    "arbiter loss": 3,
+    "single_abstained gain": 2,
+    "arbiter gain": 2,
+    "none_passes gain": 2
+   },
+   "r2_minus_v9": {
+    "diff": -0.6,
+    "lo": -1.4000000000000001,
+    "hi": 0.0,
+    "better": 0,
+    "worse": 3,
+    "mcnemar_p": 0.25
+   },
+   "criterion": {
+    "measure": "v9 cascade - Self-Ask alone",
+    "value": 3.8,
+    "accuracy_holds": true,
+    "tokens_hold": true
+   }
+  },
+  "qwen_2wiki": {
+   "n": 500,
+   "v9": {
+    "cascade_em": 0.72,
+    "cascade_f1": 0.8029137973137973,
+    "selfask_em": 0.72,
+    "single_em": 0.358,
+    "tokens_mean": 13561.604,
+    "tokens_p90": 19474,
+    "tokens_max": 31188,
+    "llm_calls_mean": 5.556,
+    "marker_compliance": 0.666,
+    "c1_triggered": 115,
+    "c1_ok": 32,
+    "routes": {
+     "only_one_passes": 211,
+     "agreement_exact": 174,
+     "agreement_exact_unproven": 7,
+     "agreement_containment": 26,
+     "arbiter": 53,
+     "traceable_or_default": 13,
+     "none_passes": 6,
+     "single_abstained": 10
+    },
+    "errors": 0
+   },
+   "v9_cascade_minus_selfask": {
+    "diff": 0.0,
+    "lo": -1.6,
+    "hi": 1.6,
+    "better": 9,
+    "worse": 9,
+    "mcnemar_p": 1.0
+   },
+   "cascade_vs_selfask_by_route": {
+    "arbiter loss": 9,
+    "arbiter gain": 4,
+    "only_one_passes gain": 5
+   },
+   "r2_minus_v9": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0,
+    "worse": 0,
+    "mcnemar_p": 1.0
+   },
+   "criterion": {
+    "measure": "v9 cascade - Self-Ask alone",
+    "value": 0.0,
+    "accuracy_holds": true,
+    "tokens_hold": true
+   }
+  }
+ },
+ "gate_holds": true
+}

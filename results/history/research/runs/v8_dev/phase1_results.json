@@ -1,0 +1,134 @@
+{
+ "2wiki": {
+  "hyp c | evid i | conflict v7": {
+   "right": 202,
+   "right_sup": 188,
+   "right_conf": 2,
+   "wrong": 37,
+   "wrong_sup": 31,
+   "wrong_conf": 2
+  },
+  "hyp c | evid i | conflict C": {
+   "right": 202,
+   "right_sup": 188,
+   "right_conf": 2,
+   "wrong": 37,
+   "wrong_sup": 31,
+   "wrong_conf": 2
+  },
+  "hyp c | evid ii | conflict v7": {
+   "right": 202,
+   "right_sup": 198,
+   "right_conf": 2,
+   "wrong": 37,
+   "wrong_sup": 33,
+   "wrong_conf": 2
+  },
+  "hyp c | evid ii | conflict C": {
+   "right": 202,
+   "right_sup": 198,
+   "right_conf": 2,
+   "wrong": 37,
+   "wrong_sup": 33,
+   "wrong_conf": 2
+  },
+  "hyp a | evid i | conflict v7": {
+   "right": 202,
+   "right_sup": 190,
+   "right_conf": 0,
+   "wrong": 37,
+   "wrong_sup": 34,
+   "wrong_conf": 2
+  },
+  "hyp a | evid i | conflict C": {
+   "right": 202,
+   "right_sup": 190,
+   "right_conf": 0,
+   "wrong": 37,
+   "wrong_sup": 34,
+   "wrong_conf": 2
+  },
+  "hyp a | evid ii | conflict v7": {
+   "right": 202,
+   "right_sup": 200,
+   "right_conf": 0,
+   "wrong": 37,
+   "wrong_sup": 36,
+   "wrong_conf": 0
+  },
+  "hyp a | evid ii | conflict C": {
+   "right": 202,
+   "right_sup": 200,
+   "right_conf": 0,
+   "wrong": 37,
+   "wrong_sup": 36,
+   "wrong_conf": 0
+  }
+ },
+ "musique": {
+  "hyp c | evid i | conflict v7": {
+   "right": 190,
+   "right_sup": 150,
+   "right_conf": 12,
+   "wrong": 89,
+   "wrong_sup": 48,
+   "wrong_conf": 14
+  },
+  "hyp c | evid i | conflict C": {
+   "right": 190,
+   "right_sup": 150,
+   "right_conf": 6,
+   "wrong": 89,
+   "wrong_sup": 48,
+   "wrong_conf": 9
+  },
+  "hyp c | evid ii | conflict v7": {
+   "right": 190,
+   "right_sup": 168,
+   "right_conf": 14,
+   "wrong": 89,
+   "wrong_sup": 57,
+   "wrong_conf": 12
+  },
+  "hyp c | evid ii | conflict C": {
+   "right": 190,
+   "right_sup": 168,
+   "right_conf": 6,
+   "wrong": 89,
+   "wrong_sup": 57,
+   "wrong_conf": 6
+  },
+  "hyp a | evid i | conflict v7": {
+   "right": 190,
+   "right_sup": 147,
+   "right_conf": 16,
+   "wrong": 89,
+   "wrong_sup": 46,
+   "wrong_conf": 14
+  },
+  "hyp a | evid i | conflict C": {
+   "right": 190,
+   "right_sup": 147,
+   "right_conf": 6,
+   "wrong": 89,
+   "wrong_sup": 46,
+   "wrong_conf": 6
+  },
+  "hyp a | evid ii | conflict v7": {
+   "right": 190,
+   "right_sup": 172,
+   "right_conf": 12,
+   "wrong": 89,
+   "wrong_sup": 49,
+   "wrong_conf": 20
+  },
+  "hyp a | evid ii | conflict C": {
+   "right": 190,
+   "right_sup": 172,
+   "right_conf": 6,
+   "wrong": 89,
+   "wrong_sup": 49,
+   "wrong_conf": 8
+  }
+ }
+}

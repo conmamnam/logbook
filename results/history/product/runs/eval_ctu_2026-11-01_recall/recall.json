@@ -1,0 +1,270 @@
+{
+ "questions": [
+  {
+   "id": "s01",
+   "kind": "single_hop",
+   "source": "01 Điều 4 khoản 1",
+   "gold": [
+    "Điều 4. Thời gian làm việc và thời giờ nghỉ ngơi của giảng viên, giáo viên, khoản 1 (1 chunks)"
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "single_hop",
+   "source": "01 Điều 5 khoản 2",
+   "gold": [
+    "Điều 5. Định mức giờ chuẩn, khoản 2 (1 chunks)"
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "single_hop",
+   "source": "01 Điều 2 khoản 2",
+   "gold": [
+    "Điều 2. Các khái niệm, khoản 2 (1 chunks)"
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "single_hop",
+   "source": "01 Điều 8 khoản 2",
+   "gold": [
+    "Điều 8. Miễn giảm định mức giờ chuẩn của giảng viên, giáo viên, khoản 2 (1 chunks)"
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "single_hop",
+   "source": "01 Điều 8 khoản 1",
+   "gold": [
+    "Điều 8. Miễn giảm định mức giờ chuẩn của giảng viên, giáo viên, khoản 1 (1 chunks)"
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "single_hop",
+   "source": "01 Điều 9 khoản 5 điểm a",
+   "gold": [
+    "Điều 9. Nguyên tắc tính giờ định mức, đánh giá mức độ hoàn thành nhiệm vụ và xác định chế độ làm việc vượt định mức, khoản 5, điểm a (1 chunks)"
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "single_hop",
+   "source": "01 Bảng 1 hàng 1",
+   "gold": [
+    "Điều 5. Định mức giờ chuẩn, khoản 1, Bảng 1. Định mức giờ chuẩn của giảng viên, hàng 1 (1 chunks)"
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "single_hop",
+   "source": "01 Bảng 1 hàng 2",
+   "gold": [
+    "Điều 5. Định mức giờ chuẩn, khoản 1, Bảng 1. Định mức giờ chuẩn của giảng viên, hàng 2 (1 chunks)"
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "single_hop",
+   "source": "01 Bảng 4 hàng 6",
+   "gold": [
+    "Điều 7. Quy đổi nội dung công việc thành giờ chuẩn, khoản 1, Bảng 4. Quy đổi nội dung công việc, sản phẩm thành giờ chuẩn, hàng 6 (1 chunks)"
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "single_hop",
+   "source": "01 Bảng 1 hàng 8",
+   "gold": [
+    "Điều 5. Định mức giờ chuẩn, khoản 1, Bảng 1. Định mức giờ chuẩn của giảng viên, hàng 8 (1 chunks)"
+   ]
+  },
+  {
+   "id": "m01",
+   "kind": "multi_hop",
+   "source": "01 Điều 5 khoản 3; 01 Bảng 2 hàng 2",
+   "gold": [
+    "Điều 5. Định mức giờ chuẩn, khoản 3 (1 chunks)",
+    "Điều 5. Định mức giờ chuẩn, khoản 3, Bảng 2. Tỷ lệ thực hiện tổng định mức giờ chuẩn của giảng viên có giữ chức vụ lãnh đạo, quản lý hoặc kiêm nhiệm công tác đoàn thể, hàng 2 (1 chunks)"
+   ]
+  },
+  {
+   "id": "m02",
+   "kind": "multi_hop",
+   "source": "01 Điều 5 khoản 3; 01 Bảng 2 hàng 5; 01 Bảng 2 hàng 9",
+   "gold": [
+    "Điều 5. Định mức giờ chuẩn, khoản 3 (1 chunks)",
+    "Điều 5. Định mức giờ chuẩn, khoản 3, Bảng 2. Tỷ lệ thực hiện tổng định mức giờ chuẩn của giảng viên có giữ chức vụ lãnh đạo, quản lý hoặc kiêm nhiệm công tác đoàn thể, hàng 5 (4 chunks)",
+    "Điều 5. Định mức giờ chuẩn, khoản 3, Bảng 2. Tỷ lệ thực hiện tổng định mức giờ chuẩn của giảng viên có giữ chức vụ lãnh đạo, quản lý hoặc kiêm nhiệm công tác đoàn thể, hàng 9 (3 chunks)"
+   ]
+  },
+  {
+   "id": "m03",
+   "kind": "multi_hop",
+   "source": "01 Điều 5 khoản 3; 01 Bảng 2 hàng 1",
+   "gold": [
+    "Điều 5. Định mức giờ chuẩn, khoản 3 (1 chunks)",
+    "Điều 5. Định mức giờ chuẩn, khoản 3, Bảng 2. Tỷ lệ thực hiện tổng định mức giờ chuẩn của giảng viên có giữ chức vụ lãnh đạo, quản lý hoặc kiêm nhiệm công tác đoàn thể, hàng 1 (1 chunks)"
+   ]
+  },
+  {
+   "id": "m04",
+   "kind": "multi_hop",
+   "source": "01 Điều 9 khoản 2",
+   "gold": [
+    "Điều 9. Nguyên tắc tính giờ định mức, đánh giá mức độ hoàn thành nhiệm vụ và xác định chế độ làm việc vượt định mức, khoản 2 (1 chunks)"
+   ]
+  },
+  {
+   "id": "m05",
+   "kind": "multi_hop",
+   "source": "01 Điều 1 khoản 2",
+   "gold": [
+    "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng, khoản 2 (1 chunks)"
+   ]
+  },
+  {
+   "id": "m06",
+   "kind": "multi_hop",
+   "source": "01 Điều 8 khoản 3 điểm a",
+   "gold": [
+    "Điều 8. Miễn giảm định mức giờ chuẩn của giảng viên, giáo viên, khoản 3, điểm a (1 chunks)"
+   ]
+  },
+  {
+   "id": "m07",
+   "kind": "multi_hop",
+   "source": "01 Bảng 1 hàng 9; 01 Điều 9 khoản 5 điểm a",
+   "gold": [
+    "Điều 9. Nguyên tắc tính giờ định mức, đánh giá mức độ hoàn thành nhiệm vụ và xác định chế độ làm việc vượt định mức, khoản 5, điểm a (1 chunks)",
+    "Điều 5. Định mức giờ chuẩn, khoản 1, Bảng 1. Định mức giờ chuẩn của giảng viên, hàng 9 (1 chunks)"
+   ]
+  },
+  {
+   "id": "m08",
+   "kind": "multi_hop",
+   "source": "01 Bảng 4 hàng 1",
+   "gold": [
+    "Điều 7. Quy đổi nội dung công việc thành giờ chuẩn, khoản 1, Bảng 4. Quy đổi nội dung công việc, sản phẩm thành giờ chuẩn, hàng 1 (2 chunks)"
+   ]
+  },
+  {
+   "id": "m09",
+   "kind": "multi_hop",
+   "source": "01 Bảng 1 hàng 1; 01 Điều 9 khoản 5 điểm a",
+   "gold": [
+    "Điều 9. Nguyên tắc tính giờ định mức, đánh giá mức độ hoàn thành nhiệm vụ và xác định chế độ làm việc vượt định mức, khoản 5, điểm a (1 chunks)",
+    "Điều 5. Định mức giờ chuẩn, khoản 1, Bảng 1. Định mức giờ chuẩn của giảng viên, hàng 1 (1 chunks)"
+   ]
+  },
+  {
+   "id": "m10",
+   "kind": "multi_hop",
+   "source": "01 Điều 5 khoản 3; 01 Bảng 2 hàng 5",
+   "gold": [
+    "Điều 5. Định mức giờ chuẩn, khoản 3 (1 chunks)",
+    "Điều 5. Định mức giờ chuẩn, khoản 3, Bảng 2. Tỷ lệ thực hiện tổng định mức giờ chuẩn của giảng viên có giữ chức vụ lãnh đạo, quản lý hoặc kiêm nhiệm công tác đoàn thể, hàng 5 (4 chunks)"
+   ]
+  },
+  {
+   "id": "m11",
+   "kind": "multi_hop",
+   "source": "01 Điều 5 khoản 3; 01 Bảng 2 hàng 4",
+   "gold": [
+    "Điều 5. Định mức giờ chuẩn, khoản 3 (1 chunks)",
+    "Điều 5. Định mức giờ chuẩn, khoản 3, Bảng 2. Tỷ lệ thực hiện tổng định mức giờ chuẩn của giảng viên có giữ chức vụ lãnh đạo, quản lý hoặc kiêm nhiệm công tác đoàn thể, hàng 4 (3 chunks)"
+   ]
+  },
+  {
+   "id": "m12",
+   "kind": "multi_hop",
+   "source": "01 Điều 5 khoản 3; 01 Bảng 2 hàng 8",
+   "gold": [
+    "Điều 5. Định mức giờ chuẩn, khoản 3 (1 chunks)",
+    "Điều 5. Định mức giờ chuẩn, khoản 3, Bảng 2. Tỷ lệ thực hiện tổng định mức giờ chuẩn của giảng viên có giữ chức vụ lãnh đạo, quản lý hoặc kiêm nhiệm công tác đoàn thể, hàng 8 (5 chunks)"
+   ]
+  },
+  {
+   "id": "m13",
+   "kind": "multi_hop",
+   "source": "01 Bảng 1 hàng 8; 01 Điều 8 khoản 1",
+   "gold": [
+    "Điều 8. Miễn giảm định mức giờ chuẩn của giảng viên, giáo viên, khoản 1 (1 chunks)",
+    "Điều 5. Định mức giờ chuẩn, khoản 1, Bảng 1. Định mức giờ chuẩn của giảng viên, hàng 8 (1 chunks)"
+   ]
+  },
+  {
+   "id": "m14",
+   "kind": "multi_hop",
+   "source": "01 Điều 8 khoản 3 điểm a; 01 Điều 9 khoản 3",
+   "gold": [
+    "Điều 8. Miễn giảm định mức giờ chuẩn của giảng viên, giáo viên, khoản 3, điểm a (1 chunks)",
+    "Điều 9. Nguyên tắc tính giờ định mức, đánh giá mức độ hoàn thành nhiệm vụ và xác định chế độ làm việc vượt định mức, khoản 3 (1 chunks)"
+   ]
+  },
+  {
+   "id": "m15",
+   "kind": "multi_hop",
+   "source": "01 Điều 9 khoản 6 điểm a; 01 Bảng 4 hàng 9",
+   "gold": [
+    "Điều 9. Nguyên tắc tính giờ định mức, đánh giá mức độ hoàn thành nhiệm vụ và xác định chế độ làm việc vượt định mức, khoản 6 (1 chunks)",
+    "Điều 7. Quy đổi nội dung công việc thành giờ chuẩn, khoản 1, Bảng 4. Quy đổi nội dung công việc, sản phẩm thành giờ chuẩn, hàng 9 (4 chunks)"
+   ]
+  }
+ ],
+ "modes": {
+  "dense": {
+   "single_hop": {
+    "n": 10,
+    "all_gold_at_5": 9,
+    "recall@1": 0.7,
+    "recall@3": 0.8,
+    "recall@5": 0.9,
+    "recall@10": 1.0
+   },
+   "all": {
+    "n": 25,
+    "all_gold_at_5": 13,
+    "recall@1": 0.473,
+    "recall@3": 0.593,
+    "recall@5": 0.727,
+    "recall@10": 0.787
+   },
+   "multi_hop": {
+    "n": 15,
+    "all_gold_at_5": 4,
+    "recall@1": 0.322,
+    "recall@3": 0.456,
+    "recall@5": 0.611,
+    "recall@10": 0.644
+   }
+  },
+  "hybrid": {
+   "single_hop": {
+    "n": 10,
+    "all_gold_at_5": 9,
+    "recall@1": 0.7,
+    "recall@3": 0.8,
+    "recall@5": 0.9,
+    "recall@10": 1.0
+   },
+   "all": {
+    "n": 25,
+    "all_gold_at_5": 14,
+    "recall@1": 0.473,
+    "recall@3": 0.633,
+    "recall@5": 0.747,
+    "recall@10": 0.847
+   },
+   "multi_hop": {
+    "n": 15,
+    "all_gold_at_5": 5,
+    "recall@1": 0.322,
+    "recall@3": 0.522,
+    "recall@5": 0.644,
+    "recall@10": 0.744
+   }
+  }
+ }
+}

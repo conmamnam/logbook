@@ -23,11 +23,12 @@ Qwen2.5-7B-Instruct.
 | `results/` | the score files those scripts write (the numbers in the paper) |
 | `tests/` | switch tests of the system with a scripted LLM (no model, no dataset question) |
 | `scripts/` | data download, index building, one engine run (`baselines/run_baselines.sh` for the baselines) |
+| `results/history/` | recorded results of earlier engine versions and of the HR assistant built on the engine, cited by the project's reports; not rebuilt by this code (`docs/report_sources.md`) |
 
 ## 1. Check the reported numbers (no GPU, a few minutes)
 
 The outputs of every reported run (per-question traces with every LLM call, retrieval result and decision; baseline predictions
-and call logs) are in a separate archive, **logbook-outputs.tar.gz** (link in the paper's supplementary material).
+and call logs) are in a separate archive, **logbook-outputs.tar.gz**, attached to the repository's release with its sha256 (`docs/report_sources.md`).
 
 ```bash
 uv sync                                   # Python 3.12

@@ -1,0 +1,170 @@
+{
+ "v6 Self-Ask, pilot500": {
+  "counts": {
+   "questions": 500,
+   "3hop": 156,
+   "single EM": 124.0,
+   "Self-Ask EM": 177,
+   "cascade EM": 192.0,
+   "out-of-order questions": 112,
+   "answering hops": 1319,
+   "gold steps": 1326,
+   "covered steps": 749,
+   "questions with fewer answering hops than gold steps": 104,
+   "Self-Ask wrong": 323,
+   "2hop": 259,
+   "4hop": 85
+  },
+  "stage": {
+   "retrieval_miss": 46,
+   "final_step_covered": 54,
+   "intermediate_as_final": 36,
+   "wrong_step": 182,
+   "premature_stop": 5
+  },
+  "hop_kinds": {
+   "on-chain": 808,
+   "off-chain (matches no gold step)": 471,
+   "redundant (repeats an earlier answer)": 40
+  }
+ },
+ "v6, probe50": {
+  "counts": {
+   "questions": 50,
+   "3hop": 16,
+   "single EM": 16.0,
+   "Self-Ask EM": 22,
+   "cascade EM": 25.0,
+   "out-of-order questions": 14,
+   "answering hops": 131,
+   "gold steps": 132,
+   "covered steps": 78,
+   "questions with fewer answering hops than gold steps": 10,
+   "2hop": 26,
+   "Self-Ask wrong": 28,
+   "4hop": 8
+  },
+  "stage": {
+   "wrong_step": 18,
+   "retrieval_miss": 3,
+   "final_step_covered": 5,
+   "intermediate_as_final": 2
+  },
+  "hop_kinds": {
+   "on-chain": 82,
+   "off-chain (matches no gold step)": 47,
+   "redundant (repeats an earlier answer)": 2
+  }
+ },
+ "A3a, probe50": {
+  "counts": {
+   "questions": 50,
+   "3hop": 16,
+   "single EM": 16.0,
+   "Self-Ask EM": 25,
+   "cascade EM": 26.0,
+   "out-of-order questions": 9,
+   "answering hops": 135,
+   "gold steps": 132,
+   "covered steps": 93,
+   "questions with fewer answering hops than gold steps": 8,
+   "2hop": 26,
+   "4hop": 8,
+   "Self-Ask wrong": 25
+  },
+  "stage": {
+   "wrong_step": 14,
+   "final_step_covered": 5,
+   "retrieval_miss": 3,
+   "intermediate_as_final": 2,
+   "premature_stop": 1
+  },
+  "hop_kinds": {
+   "on-chain": 101,
+   "off-chain (matches no gold step)": 31,
+   "redundant (repeats an earlier answer)": 3
+  }
+ },
+ "B1, probe50": {
+  "counts": {
+   "questions": 50,
+   "3hop": 16,
+   "single EM": 16.0,
+   "Self-Ask EM": 27,
+   "cascade EM": 27.0,
+   "out-of-order questions": 11,
+   "answering hops": 134,
+   "gold steps": 132,
+   "covered steps": 92,
+   "questions with fewer answering hops than gold steps": 6,
+   "2hop": 26,
+   "Self-Ask wrong": 23,
+   "4hop": 8
+  },
+  "stage": {
+   "intermediate_as_final": 5,
+   "wrong_step": 12,
+   "retrieval_miss": 3,
+   "final_step_covered": 3
+  },
+  "hop_kinds": {
+   "on-chain": 104,
+   "off-chain (matches no gold step)": 29,
+   "redundant (repeats an earlier answer)": 1
+  }
+ },
+ "oracle-own, probe50": {
+  "counts": {
+   "questions": 50,
+   "3hop": 16,
+   "single EM": 16.0,
+   "Self-Ask EM": 29,
+   "cascade EM": 31.0,
+   "out-of-order questions": 8,
+   "answering hops": 129,
+   "gold steps": 132,
+   "covered steps": 105,
+   "questions with fewer answering hops than gold steps": 2,
+   "2hop": 26,
+   "Self-Ask wrong": 21,
+   "4hop": 8
+  },
+  "stage": {
+   "wrong_step": 11,
+   "retrieval_miss": 4,
+   "final_step_covered": 4,
+   "premature_stop": 2
+  },
+  "hop_kinds": {
+   "on-chain": 106,
+   "off-chain (matches no gold step)": 23
+  }
+ },
+ "oracle-gold, probe50": {
+  "counts": {
+   "questions": 50,
+   "3hop": 16,
+   "single EM": 16.0,
+   "Self-Ask EM": 31,
+   "cascade EM": 30.0,
+   "out-of-order questions": 11,
+   "answering hops": 129,
+   "gold steps": 132,
+   "covered steps": 108,
+   "questions with fewer answering hops than gold steps": 2,
+   "2hop": 26,
+   "4hop": 8,
+   "Self-Ask wrong": 19
+  },
+  "stage": {
+   "final_step_covered": 4,
+   "wrong_step": 9,
+   "retrieval_miss": 4,
+   "premature_stop": 2
+  },
+  "hop_kinds": {
+   "on-chain": 109,
+   "off-chain (matches no gold step)": 20
+  }
+ }
+}
