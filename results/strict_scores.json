@@ -1,0 +1,143 @@
+{
+ "note": "written by analysis/score_strict.py; post-lock, descriptive. official: answer + aliases (+ demonyms for 2Wiki); strict: the main answer only",
+ "cells": {
+  "llama_musique": {
+   "no retrieval": {
+    "official": 7.4,
+    "strict": 5.0,
+    "gap": 2.4000000000000004
+   },
+   "TASR": {
+    "official": 7.8,
+    "strict": 7.0,
+    "gap": 0.7999999999999998
+   },
+   "Iter-RetGen": {
+    "official": 27.6,
+    "strict": 24.6,
+    "gap": 3.0
+   },
+   "FLARE": {
+    "official": 31.8,
+    "strict": 28.2,
+    "gap": 3.6000000000000014
+   },
+   "IRCoT": {
+    "official": 29.8,
+    "strict": 26.0,
+    "gap": 3.8000000000000007
+   },
+   "Logbook": {
+    "official": 31.2,
+    "strict": 26.8,
+    "gap": 4.399999999999999
+   }
+  },
+  "llama_2wiki": {
+   "no retrieval": {
+    "official": 28.6,
+    "strict": 26.8,
+    "gap": 1.8000000000000007
+   },
+   "TASR": {
+    "official": 30.6,
+    "strict": 29.0,
+    "gap": 1.6000000000000014
+   },
+   "Iter-RetGen": {
+    "official": 60.8,
+    "strict": 53.8,
+    "gap": 7.0
+   },
+   "FLARE": {
+    "official": 63.6,
+    "strict": 56.0,
+    "gap": 7.600000000000001
+   },
+   "IRCoT": {
+    "official": 68.2,
+    "strict": 61.8,
+    "gap": 6.400000000000006
+   },
+   "Logbook": {
+    "official": 68.4,
+    "strict": 61.2,
+    "gap": 7.200000000000003
+   }
+  },
+  "qwen_musique": {
+   "no retrieval": {
+    "official": 3.8,
+    "strict": 2.4,
+    "gap": 1.4
+   },
+   "TASR": {
+    "official": 8.0,
+    "strict": 6.4,
+    "gap": 1.5999999999999996
+   },
+   "Iter-RetGen": {
+    "official": 17.4,
+    "strict": 15.4,
+    "gap": 1.9999999999999982
+   },
+   "FLARE": {
+    "official": 18.0,
+    "strict": 16.2,
+    "gap": 1.8000000000000007
+   },
+   "Search-R1": {
+    "official": 28.4,
+    "strict": 24.8,
+    "gap": 3.599999999999998
+   },
+   "IRCoT": {
+    "official": 19.2,
+    "strict": 16.8,
+    "gap": 2.3999999999999986
+   },
+   "Logbook": {
+    "official": 32.4,
+    "strict": 28.6,
+    "gap": 3.799999999999997
+   }
+  },
+  "qwen_2wiki": {
+   "no retrieval": {
+    "official": 25.2,
+    "strict": 23.2,
+    "gap": 2.0
+   },
+   "TASR": {
+    "official": 33.0,
+    "strict": 31.2,
+    "gap": 1.8000000000000007
+   },
+   "Iter-RetGen": {
+    "official": 43.2,
+    "strict": 36.8,
+    "gap": 6.400000000000006
+   },
+   "FLARE": {
+    "official": 50.4,
+    "strict": 45.2,
+    "gap": 5.199999999999996
+   },
+   "Search-R1": {
+    "official": 59.6,
+    "strict": 53.6,
+    "gap": 6.0
+   },
+   "IRCoT": {
+    "official": 59.6,
+    "strict": 53.4,
+    "gap": 6.200000000000003
+   },
+   "Logbook": {
+    "official": 62.0,
+    "strict": 55.2,
+    "gap": 6.799999999999997
+   }
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+  "dataset": "2wiki",
+  "rule": "Candidates in the order of runs/fewshot/<dataset>_candidates.json (shuffled with the seed, filtered by static conditions). The first candidate of each group is taken; only candidates with wrong labels are skipped (reason recorded in skipped). Follow-ups and intermediate answers are written by a person. If a hop has no gold sentence in the BM25 top-3, the next candidate is taken; follow-ups are never rewritten to get into the top-3.",
+  "skipped": [
+    {
+      "question_id": "2wiki:eedd6c4e48f1",
+      "group": "compositional",
+      "reason": "The supporting sentence of hop 2 (\"Michael Joseph Jackson (August 29, 1958 – June 25, 2009) was an American singer…\") does not name Michael Jackson's father; the answer only matches as a substring of the name."
+    },
+    {
+      "question_id": "2wiki:89b2e895512e",
+      "group": "compositional",
+      "reason": "Hop \"Who is the spouse of Edwin L. Marin?\": the gold sentence uses \"married\" and ranks 4th in BM25."
+    }
+  ],
+  "examples": [
+    {
+      "question_id": "2wiki:7472ed5e09c3",
+      "hops": [
+        {
+          "follow_up": "Who performed the song You're the Best?",
+          "intermediate_answer": "Joe Esposito."
+        },
+        {
+          "follow_up": "What nationality is Joe Esposito?",
+          "intermediate_answer": "American."
+        }
+      ],
+      "final_answer": "American"
+    },
+    {
+      "question_id": "2wiki:9c7d898c4f51",
+      "hops": [
+        {
+          "follow_up": "Who is the mother of Princess Benedikte of Denmark?",
+          "intermediate_answer": "Queen Ingrid of Denmark."
+        },
+        {
+          "follow_up": "Who is the father of Queen Ingrid of Denmark?",
+          "intermediate_answer": "Gustaf VI Adolf of Sweden."
+        }
+      ],
+      "final_answer": "Gustaf VI Adolf of Sweden"
+    },
+    {
+      "question_id": "2wiki:9196edc7a775",
+      "hops": [
+        {
+          "follow_up": "When was Felipe Alexandre Januário Gomes born?",
+          "intermediate_answer": "6 December 1988."
+        },
+        {
+          "follow_up": "When was Thomas Bevan (cricketer) born?",
+          "intermediate_answer": "14 February 1900."
+        }
+      ],
+      "final_answer": "Felipe Alexandre Januário Gomes"
+    },
+    {
+      "question_id": "2wiki:85890bfdf9d8",
+      "hops": [
+        {
+          "follow_up": "Who directed The Peak Scaler?",
+          "intermediate_answer": "Franz Wenzler."
+        },
+        {
+          "follow_up": "Who directed the film Slim?",
+          "intermediate_answer": "Ray Enright."
+        },
+        {
+          "follow_up": "When was Franz Wenzler born?",
+          "intermediate_answer": "26 April 1893."
+        },
+        {
+          "follow_up": "When was Ray Enright born?",
+          "intermediate_answer": "March 25, 1896."
+        }
+      ],
+      "final_answer": "The Peak Scaler"
+    }
+  ]
+}

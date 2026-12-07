@@ -1,0 +1,59 @@
+Question: Who is the spouse of the director of film Fort Worth (Film)?
+Evidence:
+- Fort Worth (film): Fort Worth is a 1951 American Western film directed by Edwin L. Marin and starring Randolph Scott.
+- Fort Worth (film): It is Marin's final directing work, as he died two months before the release.
+- Maria Teresa, Grand Duchess of Luxembourg: Maria Teresa, Grand Duchess of Luxembourg( born María Teresa Mestre y Batista; on 22 March 1956), is the spouse of Grand Duke Henri.
+- Heather D. Gibson: She is the spouse of Euclid Tsakalotos, former Greek Minister of Finance.
+- Sophia Magdalena of Denmark: Sophia Magdalena of Denmark (3 July 1746 – 21 August 1813) was Queen of Sweden as the spouse of King Gustav III.
+- Adib Kheir: His granddaughter is the spouse of Manaf Tlass.
+- Princess Auguste of Bavaria (1875–1964): Princess Auguste of Bavaria( 28 April 1877 – 25 June 1964) was a member of the Bavarian Royal House of Wittelsbach and the spouse of Archduke Joseph August of Austria.
+- Mehdi Abrishamchi: He is the former spouse of the group's current leader, Maryam Rajavi, whom he divorced so that she could become the spouse of Massoud Rajavi.
+- Gertrude of Bavaria: Gertrude of Saxony and Bavaria( 1152/55–1197) was Duchess of Swabia as the spouse of Duke Frederick IV, and Queen of Denmark as the spouse of King Canute VI.
+- Edwin L. Marin: He was married to actress Ann Morriss.
+Answer: Fort Worth (film) was directed by Edwin L. Marin, and Edwin L. Marin was married to actress Ann Morriss.
+So the final answer is: Ann Morriss
+
+Question: Who is the paternal grandmother of Konrad Ii Of Masovia?
+Evidence:
+- Konrad II of Masovia: He was the eldest son of Siemowit I of Masovia and Pereyaslava, a daughter of Prince Daniel of Halych.
+- Konrad II of Masovia: Konrad II of Czersk (pl: "Konrad II czerski"; c. 1250 – 24 June/21 October 1294), was a Polish prince member of the House of Piast, Duke of Masovia during 1264-1275 jointly with his brother, since 1275 sole ruler over Czersk and Duke of Sandomierz during 1289.
+- Anna of Masovia, Duchess of Racibórz: She was the daughter and only child of Konrad II of Masovia and Hedwig, daughter of Bolesław II the Bald.
+- Euphemia of Racibórz: She was the third child but second daughter of Duke Przemysław of Racibórz by his wife Anna, daughter of Konrad II of Masovia.
+- Siemowit I of Masovia: He was the sixth son of Konrad I of Masovia and his wife Agafia of Rus.
+- Anna of Masovia: She was the second daughter of Konrad III of Masovia and Anna Radziwiłł.
+- Sophia of Masovia: Sophia had three siblings: Stanislaus I of Masovia, Janusz III of Masovia and Anna of Masovia, both her brothers died childless and so Anna and Sophia were the last Masovian Piasts.
+- Sophia of Masovia: Anna, Stephen and Klara; however, other sources claim that Klara was the couple's only child.
+- Sophia of Masovia: Sophia of Masovia( 1497/1498- before 11 March 1543) was a Princess of Masovia, daughter of Konrad III Rudy, Duke of Masovia and his wife Anna Radziwiłł.
+- Sophia of Masovia: Soon after Janusz's death, the Duchy of Masovia was annexed into the kingdom of Poland, despite resistance from some of the Masovian nobility.
+Answer: Konrad II of Masovia was the son of Siemowit I of Masovia, and Siemowit I was the son of Konrad I of Masovia and his wife Agafia of Rus, so his paternal grandmother is Agafia of Rus.
+So the final answer is: Agafia of Rus
+
+Question: Who is younger, Felipe Alexandre Januário Gomes or Thomas Bevan (cricketer)?
+Evidence:
+- Thomas Bevan (cricketer): Thomas Bevan( 14 February 1900 – 12 June 1942) was an English first- class cricketer and British Army officer.
+- Felipe Alexandre Januário Gomes: Felipe Alexandre Januário Gomes, commonly known as Felipe Gomes or Felipe( born 6 December 1988), is a Brazilian footballer who plays as a goalkeeper.
+- Thomas Bevan (cricketer): He also played first- class cricket for the British Army cricket team.
+- Thomas Bevan (cricketer): Bevan was commissioned into the Coldstream Guards in December 1919 after graduating from Sandhurst.
+- Thomas Bevan (cricketer): He would serve with the Coldstream Guards until his death during the Second World War, at which he commanded the 3rd Battalion, Coldstream Guards.
+- Thomas Bevan: Thomas Bevan( c.1796 – 31 January 1819) was, with fellow Welshman David Jones, the first Christian missionary to Madagascar, sent by the London Missionary Society.
+- Jihyun Yoon: Yoon won the award along with Georg Kaltenbrunner, Michael Marcuzzi, Thomas Bevan and Andrew Graham.
+- Felipillo: His real name is not known.
+- Felipillo: Felipillo( or Felipe) was a native Amerindian interpreter who accompanied Spanish conquistadors Francisco Pizarro and Diego de Almagro on their various expeditions to Peru during their conquest of the Inca Empire.
+- Vadim Vlasov: Vadim Nikolayevich Vlasov( born 19 December 1980) is a former Russian football player.
+Answer: Felipe Alexandre Januário Gomes was born on 6 December 1988 and Thomas Bevan on 14 February 1900, so Felipe Alexandre Januário Gomes is younger.
+So the final answer is: Felipe Alexandre Januário Gomes
+
+Question: Are director of film Touch Me Not and director of film The Crimean Bridge. Made With Love! from the same country?
+Evidence:
+- The Crimean Bridge. Made with Love!: Made with Love! is a 2018 Russian romantic comedy film directed by Tigran Keosayan.
+- Touch Me Not: Touch Me Not is a 2018 internationally co-produced drama film directed by Adina Pintilie and starring Laura Benson, Tómas Lemarquis, Dirk Lange.
+- Touch Me Not: " Touch Me Not" is an experiment between fiction and documentary, and addresses the prejudices of people related to intimacy.
+- The Crimean Bridge. Made with Love!: The Crimean Bridge.
+- Adina Pintilie: Her debut film" Touch Me Not" was awarded the Golden Bear at the 68th Berlin International Film Festival.
+- Touch Me Not: The film was screened in the main competition section at the 68th Berlin International Film Festival where it won the Golden Bear.
+- Tigran Keosayan: Tigran Edmondovich Keosayan( born January 4, 1966, Moscow) is a Russian film director, actor and writer of Armenian origin.
+- Ben Cura: Ben Cura( born 30 September 1988) is a British- Argentine actor and director of film, television and theatre.
+- Jason Moore (director): Jason Moore( born October 22, 1970) is an American director of film, theatre and television.
+- Adina Pintilie: Adina Pintilie( born 12 January 1980) is a Romanian film director and screenwriter.
+Answer: Touch Me Not was directed by Adina Pintilie, a Romanian director, and The Crimean Bridge. Made with Love! was directed by Tigran Keosayan, a Russian director, so they are not from the same country.
+So the final answer is: no

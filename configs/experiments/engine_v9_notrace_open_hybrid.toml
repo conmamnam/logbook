@@ -1,0 +1,45 @@
+# ablation: no traceability refusal, Llama (replayed from traces, not run; post-lock)
+# See README.md, 'Systems'.
+
+[host]
+name = "route_select"
+operating_point = "accurate"
+tau = 1.0
+answer_rules = true
+decision = "v6"
+fewshot_version = "v5"
+mode = "standard"
+answer_extraction = "v7"
+fallback = "facts3"
+agreement_pick = "provenance"
+
+[host.single]
+top_k = 10
+rerank_candidates = 30
+answer_line = "separate"
+abstain_preserve = true
+completion_mode = "continue"
+answer_completion = true
+fewshot_file = "configs/prompts/direct_fewshot_v9_{dataset}.txt"
+fewshot_sha256 = { musique = "95587529a07184251790c9086c44eef28f129da33a7fac48609d861777a6b605", 2wiki = "3eacbf59a4613a5b12d65e031de2bd519d6c63e1ecf2f5f16fe7a554bf05fafa" }
+
+[host.multi]
+max_rounds = 6
+top_k = 5
+rerank_candidates = 20
+prompt_version = "v8a"
+target_mode = "verbatim"
+final_checks = true
+max_missing_refusals = 0
+verifier = "v8"
+state_num_predict = 400
+state_memory = true
+support_threshold = 0.5
+max_finalize_overrides = 1
+unsupported_final = "abstain"
+unknown_policy = "verify"
+
+[retrieval]
+method = "hybrid_open"
+fusion_depth = 100
+paragraphs = 50

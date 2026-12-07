@@ -1,0 +1,165 @@
+{
+ "note": "written by analysis/score_selective.py; descriptive, post-lock; do not edit by hand",
+ "cells": {
+  "llama_musique": {
+   "logbook_chain": {
+    "coverage": 83.6,
+    "acc_answered": 33.73205741626794,
+    "em": 28.2,
+    "answered": 418
+   },
+   "gate_chain": {
+    "coverage": 50.0,
+    "acc_answered": 40.0,
+    "em": 20.0,
+    "answered": 250
+   },
+   "logbook_full": {
+    "coverage": 99.2,
+    "acc_answered": 31.451612903225808,
+    "em": 31.2,
+    "answered": 496
+   },
+   "gate_full": {
+    "coverage": 99.2,
+    "acc_answered": 29.637096774193548,
+    "em": 29.4,
+    "answered": 496
+   },
+   "logbook_chain_by_status": {
+    "verified_n": 257,
+    "verified_em": 40.07782101167315,
+    "unverified_n": 161,
+    "unverified_em": 23.60248447204969
+   }
+  },
+  "llama_2wiki": {
+   "logbook_chain": {
+    "coverage": 95.8,
+    "acc_answered": 69.10229645093946,
+    "em": 66.2,
+    "answered": 479
+   },
+   "gate_chain": {
+    "coverage": 87.6,
+    "acc_answered": 73.05936073059361,
+    "em": 64.0,
+    "answered": 438
+   },
+   "logbook_full": {
+    "coverage": 99.8,
+    "acc_answered": 68.5370741482966,
+    "em": 68.4,
+    "answered": 499
+   },
+   "gate_full": {
+    "coverage": 99.8,
+    "acc_answered": 67.73547094188376,
+    "em": 67.6,
+    "answered": 499
+   },
+   "logbook_chain_by_status": {
+    "verified_n": 440,
+    "verified_em": 72.95454545454545,
+    "unverified_n": 39,
+    "unverified_em": 25.641025641025642
+   }
+  },
+  "qwen_musique": {
+   "logbook_chain": {
+    "coverage": 87.6,
+    "acc_answered": 34.018264840182646,
+    "em": 29.8,
+    "answered": 438
+   },
+   "gate_chain": {
+    "coverage": 44.2,
+    "acc_answered": 47.963800904977376,
+    "em": 21.2,
+    "answered": 221
+   },
+   "logbook_full": {
+    "coverage": 100.0,
+    "acc_answered": 32.4,
+    "em": 32.4,
+    "answered": 500
+   },
+   "gate_full": {
+    "coverage": 100.0,
+    "acc_answered": 28.8,
+    "em": 28.8,
+    "answered": 500
+   },
+   "logbook_chain_by_status": {
+    "verified_n": 222,
+    "verified_em": 46.846846846846844,
+    "unverified_n": 216,
+    "unverified_em": 20.833333333333332
+   }
+  },
+  "qwen_2wiki": {
+   "logbook_chain": {
+    "coverage": 95.8,
+    "acc_answered": 65.34446764091858,
+    "em": 62.6,
+    "answered": 479
+   },
+   "gate_chain": {
+    "coverage": 82.8,
+    "acc_answered": 68.35748792270532,
+    "em": 56.6,
+    "answered": 414
+   },
+   "logbook_full": {
+    "coverage": 100.0,
+    "acc_answered": 62.0,
+    "em": 62.0,
+    "answered": 500
+   },
+   "gate_full": {
+    "coverage": 100.0,
+    "acc_answered": 59.8,
+    "em": 59.8,
+    "answered": 500
+   },
+   "logbook_chain_by_status": {
+    "verified_n": 415,
+    "verified_em": 67.71084337349397,
+    "unverified_n": 64,
+    "unverified_em": 50.0
+   }
+  },
+  "qwen14_musique": {
+   "logbook_chain": {
+    "coverage": 88.6,
+    "acc_answered": 40.40632054176072,
+    "em": 35.8,
+    "answered": 443
+   },
+   "gate_chain": {
+    "coverage": 47.8,
+    "acc_answered": 49.7907949790795,
+    "em": 23.8,
+    "answered": 239
+   },
+   "logbook_full": {
+    "coverage": 99.4,
+    "acc_answered": 37.02213279678068,
+    "em": 36.8,
+    "answered": 497
+   },
+   "gate_full": {
+    "coverage": 99.8,
+    "acc_answered": 33.26653306613226,
+    "em": 33.2,
+    "answered": 499
+   },
+   "logbook_chain_by_status": {
+    "verified_n": 242,
+    "verified_em": 50.82644628099174,
+    "unverified_n": 201,
+    "unverified_em": 27.860696517412936
+   }
+  }
+ }
+}

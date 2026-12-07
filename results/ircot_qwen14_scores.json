@@ -1,0 +1,34 @@
+{
+ "em": {
+  "v9": 0.368,
+  "ircot": 0.23
+ },
+ "f1": {
+  "v9": 0.48207060031062804,
+  "ircot": 0.32579098472327495
+ },
+ "v9_minus_ircot": {
+  "diff": 13.8,
+  "lo": 9.6,
+  "hi": 18.0,
+  "better": 100,
+  "worse": 31,
+  "mcnemar_p": 1.16122748330721e-09,
+  "verdict": "better"
+ },
+ "cost": {
+  "v9": {
+   "prompt_tokens_mean": 16863.306,
+   "prompt_tokens_p90": 26024,
+   "llm_calls_mean": 6.07,
+   "llm_s": 39.982366225774,
+   "wall_s": 51.0590071377987
+  },
+  "ircot": {
+   "prompt_tokens_mean": 43095.89,
+   "llm_calls_mean": 5.792,
+   "llm_s": 66.803816762958
+  }
+ },
+ "token_ratio": 0.39129731396659867
+}

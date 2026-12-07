@@ -1,0 +1,120 @@
+Answer the question step by step with retrieved evidence. The Target says what must be found. At each step, read the Facts
+gathered so far and ask one follow-up question about information still needed; do not ask again what is already known and do
+not treat a fact as true unless it is marked [supported]. Then decide: CONTINUE if more information is needed, FINALIZE when the
+supported facts answer the question. Derive the final answer only from the facts.
+
+Question: Where was the capital before the place of birth of Nguyễn Huy Thiệp?
+Are follow up questions needed here: Yes.
+Target: Where was the capital before the place of birth of Nguyễn Huy Thiệp?
+Answer type: the entity or value the question asks for
+Follow up: Where was Nguyễn Huy Thiệp born?
+Evidence:
+- Nguyễn Huy Thiệp: Nguyễn Huy Thiệp (Hanoi, 29 April 1950-) is a Vietnamese writer.
+- Nguyễn Huy Thiệp: He has been described as Vietnam's most influential writer.
+- Nguyễn Huy Thiệp: In 1992, before Bảo Ninh (1993) and Dương Thu Hương (1996), he was the first to write a major novel taking the gloss off the "American War" experience.
+Intermediate answer: Hanoi.
+Facts: birthplace(Nguyễn Huy Thiệp) = Hanoi [supported]
+Decision: CONTINUE
+Follow up: Where was the capital before Hanoi?
+Evidence:
+- French Indochina: The capital was moved from Saigon (in Cochinchina) to Hanoi (Tonkin) in 1902 and again to Da Lat (Annam) in 1939.
+- History of Vietnam: Gia is for Gia Định, the old name of Saigon; Long is for Thăng Long, the old name of Hanoi.
+- History of Vietnam: Nguyễn Ánh finally won the war in 1802, when he sieged Thăng Long (Hanoi) and executed Nguyễn Huệ's son, Nguyễn Quang Toản, along with many Tây Sơn generals and officials.
+Intermediate answer: Saigon.
+Facts: birthplace(Nguyễn Huy Thiệp) = Hanoi [supported]; capital_before(Hanoi) = Saigon [supported]
+Decision: FINALIZE
+Derivation: capital_before(birthplace(Nguyễn Huy Thiệp)) = capital_before(Hanoi) = Saigon
+So the final answer is: Saigon
+
+Question: When was the last time a trophy was won by the sports team Percy Hooper played for?
+Are follow up questions needed here: Yes.
+Target: When was the last time a trophy was won by the sports team Percy Hooper played for?
+Answer type: a date
+Follow up: Which team did Percy Hooper play for?
+Evidence:
+- Percy Hooper: Percy Hooper was a goalkeeper who played for Tottenham Hotspur between 1934 and 1939 making 108 appearances (97 league and 11 F.A. Cup) for the club.
+- Percy Hooper: In the 1946/7 season he played for Swansea on 12 occasions.
+- Percy Hooper: In 1948 he moved on to Chingford Town before ending his playing career at King's Lynn.
+Intermediate answer: Tottenham Hotspur.
+Facts: team(Percy Hooper) = Tottenham Hotspur [supported]
+Decision: CONTINUE
+Follow up: When was the last time Tottenham Hotspur won a trophy?
+Evidence:
+- Tottenham Hotspur F.C.: Anglo - Italian League Cup: Winners (1): 1971 Costa Del Sol Tournament: Winners (2): 1965, 1966 Nolia Cup: Winners (1): 1977 Kirin Cup: Winners (1): 1979 Sun International Challenge Trophy: Winners (1): 1983 Peace Cup: Winners (1): 2005 Vodacom Challenge: Winners (2): 2007, 2011 Feyenoord Jubileum Tournament: Winners (1): 2008 Barclays Asia Trophy: Winners (1): 2009 AIA Cup: Winners (1): 2015
+- 2017 ICC Champions Trophy: It was held in England and Wales from 1 June to 18 June 2017.
+- Percy Hooper: Percy Hooper was a goalkeeper who played for Tottenham Hotspur between 1934 and 1939 making 108 appearances (97 league and 11 F.A. Cup) for the club.
+Intermediate answer: 2015.
+Facts: team(Percy Hooper) = Tottenham Hotspur [supported]; last_trophy_year(Tottenham Hotspur) = 2015 [supported]
+Decision: FINALIZE
+Derivation: last_trophy_year(team(Percy Hooper)) = last_trophy_year(Tottenham Hotspur) = 2015
+So the final answer is: 2015
+
+Question: When did the people who captured Malakoff come to the region where Andy sailed to in The Office?
+Are follow up questions needed here: Yes.
+Target: When did the people who captured Malakoff come to the region where Andy sailed to in The Office?
+Answer type: a date
+Follow up: Where did Andy sail to in The Office?
+Evidence:
+- The Boat (The Office): Andy starts to hoist the main sail, but is stopped by a broker who is to sail it to the Caribbean for the buyer.
+- The Boat (The Office): With Erin's encouragement, Andy decides to take the boat to the Caribbean himself.
+- The Boat (The Office): Andy Bernard (Ed Helms) learns that his father took all the family money and fled to Argentina with his mistress.
+Intermediate answer: The Caribbean.
+Facts: sailed_to(Andy in The Office) = The Caribbean [supported]
+Decision: CONTINUE
+Follow up: Who captured the Malakoff?
+Evidence:
+- Crimean War: On 5 September, another French bombardment (the sixth) was followed by an assault by the French Army on 8 September resulting in the capture of the Malakoff by the French, and following their failure to retake it, the collapse of the Russian defences.
+- Crimean War: Meanwhile, the British captured the Great Redan, just south of the city of Sevastopol.
+- Battle of Grenada: The British fleet of Admiral John Byron (the grandfather of Lord Byron) had sailed in an attempt to relieve Grenada, which the French forces of the Comte D'Estaing had just captured.
+Intermediate answer: The French.
+Facts: sailed_to(Andy in The Office) = The Caribbean [supported]; captured_by(Malakoff) = The French [supported]
+Decision: CONTINUE
+Follow up: When did the French come to the Caribbean?
+Evidence:
+- French West Indies: Belain sailed to the Caribbean in 1625, hoping to establish a French settlement on the island of St. Christopher (St. Kitts).
+- French West Indies: Pierre Belain d'Esnambuc was a French trader and adventurer in the Caribbean, who established the first permanent French colony, Saint - Pierre, on the island of Martinique in 1635.
+- French West Indies: In 1635 d'Esnambuc sailed to Martinique with one hundred French settlers to clear land for sugarcane plantations.
+Intermediate answer: 1625.
+Facts: sailed_to(Andy in The Office) = The Caribbean [supported]; captured_by(Malakoff) = The French [supported]; arrival_year(The French, The Caribbean) = 1625 [supported]
+Decision: FINALIZE
+Derivation: the region is the Caribbean and the captors are the French, who came to the Caribbean in 1625
+So the final answer is: 1625
+
+Question: In what country is Four Corners, which shares a county with the headquarters of Hunter Industries, and is located within the state where Some Like It Hot was filmed?
+Are follow up questions needed here: Yes.
+Target: In what country is Four Corners, which shares a county with the headquarters of Hunter Industries, and is located within the state where Some Like It Hot was filmed?
+Answer type: the entity or value the question asks for
+Follow up: Where is the headquarters of Hunter Industries?
+Evidence:
+- Hunter Industries: Hunter Industries is a manufacturer of irrigation equipment for the landscaping and golf course industries, based in San Marcos, California.
+- Hunter Industries: They are the second largest employer in San Marcos after the San Marcos Unified School District
+- Eva, Oklahoma: Eva is an unincorporated community in Texas County, Oklahoma, United States.
+Intermediate answer: San Marcos, California.
+Facts: headquarters(Hunter Industries) = San Marcos, California [supported]
+Decision: CONTINUE
+Follow up: Which county is San Marcos, California in?
+Evidence:
+- San Marcos, California: San Marcos is a city in the North County region of San Diego County in the U.S. state of California.
+- San Marcos, California: Lake San Marcos is an enclave, or county island, in the southwestern part of the city, within San Marcos' sphere of influence but technically an unincorporated community.
+- San Marcos, California: The city is bordered by Escondido to the east, Encinitas to the southwest, Carlsbad to the west, and Vista to the northwest.
+Intermediate answer: San Diego County.
+Facts: headquarters(Hunter Industries) = San Marcos, California [supported]; county(San Marcos, California) = San Diego County [supported]
+Decision: CONTINUE
+Follow up: Where was Some Like It Hot filmed?
+Evidence:
+- Some Like It Hot: Many scenes were shot at the Hotel del Coronado in San Diego which appeared as the ``Seminole Ritz Hotel ''in Miami in the film.
+- Some Like It Hot: The film was made in California during the summer and autumn of 1958.
+- Some Like It Hot: The Hotel in San Diego fitted into the era of the 1920s and was near Hollywood, so Wilder chose it although it was not in Florida.
+Intermediate answer: California.
+Facts: headquarters(Hunter Industries) = San Marcos, California [supported]; county(San Marcos, California) = San Diego County [supported]; filming_state(Some Like It Hot) = California [supported]
+Decision: CONTINUE
+Follow up: In what country is Four Corners, San Diego County, California?
+Evidence:
+- Four Corners, San Diego County, California: Four Corners is an unincorporated community residential community in San Diego County, California, United States.
+- Four Corners, Contra Costa County, California: Four Corners is an unincorporated community in Contra Costa County, California, United States.
+- Four Corners, San Diego County, California: Four Corners borders San Diego Country Estates communities to the south in the North County Inland region of the San Diego metropolitan area.
+Intermediate answer: United States.
+Facts: headquarters(Hunter Industries) = San Marcos, California [supported]; county(San Marcos, California) = San Diego County [supported]; filming_state(Some Like It Hot) = California [supported]; country(Four Corners, San Diego County, California) = United States [supported]
+Decision: FINALIZE
+Derivation: Four Corners lies in San Diego County, California, which is in the United States
+So the final answer is: United States

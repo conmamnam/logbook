@@ -1,0 +1,454 @@
+{
+ "prefix": "ircot_qa_llama_2wikimultihopqa",
+ "configs": [
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__2___distractor_count__1",
+   "bm25_retrieval_count": 2,
+   "distractor_count": 1,
+   "f1_cut": 0.808,
+   "em_cut": 0.72,
+   "f1_upstream": 0.781,
+   "em_upstream": 0.69,
+   "answers_cut": 4
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__2___distractor_count__2",
+   "bm25_retrieval_count": 2,
+   "distractor_count": 2,
+   "f1_cut": 0.812,
+   "em_cut": 0.71,
+   "f1_upstream": 0.792,
+   "em_upstream": 0.69,
+   "answers_cut": 3
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__2___distractor_count__3",
+   "bm25_retrieval_count": 2,
+   "distractor_count": 3,
+   "f1_cut": 0.824,
+   "em_cut": 0.72,
+   "f1_upstream": 0.804,
+   "em_upstream": 0.7,
+   "answers_cut": 3
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__1",
+   "bm25_retrieval_count": 4,
+   "distractor_count": 1,
+   "f1_cut": 0.782,
+   "em_cut": 0.7,
+   "f1_upstream": 0.761,
+   "em_upstream": 0.68,
+   "answers_cut": 3
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__2",
+   "bm25_retrieval_count": 4,
+   "distractor_count": 2,
+   "f1_cut": 0.824,
+   "em_cut": 0.74,
+   "f1_upstream": 0.79,
+   "em_upstream": 0.7,
+   "answers_cut": 5
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__3",
+   "bm25_retrieval_count": 4,
+   "distractor_count": 3,
+   "f1_cut": 0.807,
+   "em_cut": 0.7,
+   "f1_upstream": 0.779,
+   "em_upstream": 0.67,
+   "answers_cut": 5
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1",
+   "bm25_retrieval_count": 6,
+   "distractor_count": 1,
+   "f1_cut": 0.804,
+   "em_cut": 0.73,
+   "f1_upstream": 0.79,
+   "em_upstream": 0.72,
+   "answers_cut": 3
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__2",
+   "bm25_retrieval_count": 6,
+   "distractor_count": 2,
+   "f1_cut": 0.805,
+   "em_cut": 0.72,
+   "f1_upstream": 0.777,
+   "em_upstream": 0.69,
+   "answers_cut": 4
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__3",
+   "bm25_retrieval_count": 6,
+   "distractor_count": 3,
+   "f1_cut": 0.827,
+   "em_cut": 0.74,
+   "f1_upstream": 0.801,
+   "em_upstream": 0.71,
+   "answers_cut": 5
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__1",
+   "bm25_retrieval_count": 8,
+   "distractor_count": 1,
+   "f1_cut": 0.784,
+   "em_cut": 0.7,
+   "f1_upstream": 0.763,
+   "em_upstream": 0.68,
+   "answers_cut": 4
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__2",
+   "bm25_retrieval_count": 8,
+   "distractor_count": 2,
+   "f1_cut": 0.83,
+   "em_cut": 0.73,
+   "f1_upstream": 0.811,
+   "em_upstream": 0.71,
+   "answers_cut": 4
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "bm25_retrieval_count": 8,
+   "distractor_count": 3,
+   "f1_cut": 0.762,
+   "em_cut": 0.69,
+   "f1_upstream": 0.729,
+   "em_upstream": 0.66,
+   "answers_cut": 8
+  }
+ ],
+ "complete": true,
+ "best_primary": {
+  "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__2",
+  "bm25_retrieval_count": 8,
+  "distractor_count": 2,
+  "f1_cut": 0.83,
+  "em_cut": 0.73,
+  "f1_upstream": 0.811,
+  "em_upstream": 0.71,
+  "answers_cut": 4
+ },
+ "best_upstream": {
+  "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__2",
+  "bm25_retrieval_count": 8,
+  "distractor_count": 2,
+  "f1_cut": 0.83,
+  "em_cut": 0.73,
+  "f1_upstream": 0.811,
+  "em_upstream": 0.71,
+  "answers_cut": 4
+ },
+ "changed_answers": [
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__2___distractor_count__1",
+   "qid": "7ba9ad2f08d711ebbd9aac1f6bf848b6",
+   "before": "L\\u00ea Uy M\\u1ee5c",
+   "after": "Lê Uy Mục"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__2___distractor_count__1",
+   "qid": "9453798e0bdb11eba7f7acde48001122",
+   "before": "Sariwon, Hwanghae, Korea. (Note: Today, Sariwon is in North Korea.)",
+   "after": "Sariwon, Hwanghae, Korea"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__2___distractor_count__1",
+   "qid": "d6fb6616088411ebbd6dac1f6bf848b6",
+   "before": "Man-Trap. (Note: Man-Trap is not mentioned in the given text, but it is mentioned in the Wikipedia Title: Man-Trap.)",
+   "after": "Man-Trap"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__2___distractor_count__1",
+   "qid": "391991b008b711ebbd88ac1f6bf848b6",
+   "before": "Nazar\\u00edn",
+   "after": "Nazarín"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__2___distractor_count__2",
+   "qid": "7ba9ad2f08d711ebbd9aac1f6bf848b6",
+   "before": "L\\u00ea Uy M\\u1ee5c",
+   "after": "Lê Uy Mục"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__2___distractor_count__2",
+   "qid": "9453798e0bdb11eba7f7acde48001122",
+   "before": "Sariwon, Hwanghae, Korea. (Note: Today, Sariwon is located in North Korea.)",
+   "after": "Sariwon, Hwanghae, Korea"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__2___distractor_count__2",
+   "qid": "391991b008b711ebbd88ac1f6bf848b6",
+   "before": "Nazar\\u00edn",
+   "after": "Nazarín"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__2___distractor_count__3",
+   "qid": "7ba9ad2f08d711ebbd9aac1f6bf848b6",
+   "before": "L\\u00ea Uy M\\u1ee5c",
+   "after": "Lê Uy Mục"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__2___distractor_count__3",
+   "qid": "9453798e0bdb11eba7f7acde48001122",
+   "before": "Sariwon, Hwanghae, Korea. (Note: Sariwon is now in North Korea.)",
+   "after": "Sariwon, Hwanghae, Korea"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__2___distractor_count__3",
+   "qid": "391991b008b711ebbd88ac1f6bf848b6",
+   "before": "Nazar\\u00edn",
+   "after": "Nazarín"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__1",
+   "qid": "7ba9ad2f08d711ebbd9aac1f6bf848b6",
+   "before": "L\\u00ea Uy M\\u1ee5c",
+   "after": "Lê Uy Mục"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__1",
+   "qid": "9453798e0bdb11eba7f7acde48001122",
+   "before": "Sariwon, Hwanghae, Korea. (Note: Sariwon is now in North Korea, but at the time of Yu Hyun-mok's birth, it was in South Korea.)",
+   "after": "Sariwon, Hwanghae, Korea"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__1",
+   "qid": "391991b008b711ebbd88ac1f6bf848b6",
+   "before": "Nazar\\u00edn",
+   "after": "Nazarín"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__2",
+   "qid": "58a73d6a0bdd11eba7f7acde48001122",
+   "before": "24 April 1934. (Note: Forsaking All Others (1934 film) was directed by W.S. Van Dyke, not Emile Chautard.)",
+   "after": "24 April 1934"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__2",
+   "qid": "7ba9ad2f08d711ebbd9aac1f6bf848b6",
+   "before": "L\\u00ea Uy M\\u1ee5c",
+   "after": "Lê Uy Mục"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__2",
+   "qid": "f84125140bda11eba7f7acde48001122",
+   "before": "Woodland Hills, Los Angeles. (Note: Woodland Hills is a neighborhood in the San Fernando Valley region of the city of Los Angeles, California.)",
+   "after": "Woodland Hills, Los Angeles"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__2",
+   "qid": "9453798e0bdb11eba7f7acde48001122",
+   "before": "Sariwon, Hwanghae, Korea. (Note: Sariwon is now in North Korea, but at the time of Yu Hyun-mok's birth, it was in South Korea.)",
+   "after": "Sariwon, Hwanghae, Korea"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__2",
+   "qid": "391991b008b711ebbd88ac1f6bf848b6",
+   "before": "Nazar\\u00edn",
+   "after": "Nazarín"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__3",
+   "qid": "7ba9ad2f08d711ebbd9aac1f6bf848b6",
+   "before": "L\\u00ea Uy M\\u1ee5c",
+   "after": "Lê Uy Mục"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__3",
+   "qid": "97be0298099211ebbdb0ac1f6bf848b6",
+   "before": "yes. (Note: Masudiyah is not mentioned in the text, so it is not possible to answer the question about it.)",
+   "after": "yes"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__3",
+   "qid": "9453798e0bdb11eba7f7acde48001122",
+   "before": "Sariwon, Hwanghae, Korea. (Note: Sariwon is now in North Korea, but at the time of Yu Hyun-mok's birth, it was in South Korea.)",
+   "after": "Sariwon, Hwanghae, Korea"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__3",
+   "qid": "1792a0200bde11eba7f7acde48001122",
+   "before": "3 April 1891. (Gregorian Calendar) or 26 Magabit 1881 (Ethiopian Calendar). (Note: The two dates are equivalent.)",
+   "after": "3 April 1891"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__4___distractor_count__3",
+   "qid": "391991b008b711ebbd88ac1f6bf848b6",
+   "before": "Nazar\\u00edn",
+   "after": "Nazarín"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1",
+   "qid": "9453798e0bdb11eba7f7acde48001122",
+   "before": "Sariwon, Hwanghae, Korea. (Note: Sariwon is now in North Korea, but at the time of Yu Hyun-mok's birth, it was in South Korea.)",
+   "after": "Sariwon, Hwanghae, Korea"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1",
+   "qid": "391991b008b711ebbd88ac1f6bf848b6",
+   "before": "Nazar\\u00edn",
+   "after": "Nazarín"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1",
+   "qid": "d052cfe40bda11eba7f7acde48001122",
+   "before": "29 August 1966. However, this is the date of death of Augusta Victoria of Hohenzollern, not her father. Augusta Victoria of Hohenzollern's father is William, Prince of Hohenzollern. William, Prince of Hohenzollern died on 29 August 1966 is incorrect. William, Prince of Hohenzollern died on 29 August 1966 is incorrect. William, Prince of Hohenzollern died on 29 August 1966 is incorrect. William, Prince of Hohenzollern died on 29 August 1966 is incorrect. William, Prince of Hohenzollern died on 29 August 1966 is incorrect. William, Prince of Hohenzollern died on 29 August 1966 is incorrect. William, Prince of Hohenzollern died on 29 August 1966 is incorrect. William, Prince of Hohenzollern died on 29 August 1966 is incorrect. William, Prince of Hohenzollern died on 29 August 1966 is incorrect. William, Prince of Hohenzollern died on 29 August 1966 is incorrect. William, Prince of Hoh",
+   "after": "29 August 1966"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__2",
+   "qid": "7ba9ad2f08d711ebbd9aac1f6bf848b6",
+   "before": "L\\u00ea Uy M\\u1ee5c",
+   "after": "Lê Uy Mục"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__2",
+   "qid": "f84125140bda11eba7f7acde48001122",
+   "before": "Woodland Hills, Los Angeles. (Note: The text does not explicitly mention the place of death, but it is mentioned in the Wikipedia page of Frank Hall Crane that he died in Woodland Hills, Los Angeles.)",
+   "after": "Woodland Hills, Los Angeles"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__2",
+   "qid": "9453798e0bdb11eba7f7acde48001122",
+   "before": "Sariwon, Hwanghae, Korea. (Note: Sariwon is now in North Korea, but at the time of Yu Hyun-mok's birth, it was in South Korea.)",
+   "after": "Sariwon, Hwanghae, Korea"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__2",
+   "qid": "391991b008b711ebbd88ac1f6bf848b6",
+   "before": "Nazar\\u00edn",
+   "after": "Nazarín"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__3",
+   "qid": "b135816e0bdb11eba7f7acde48001122",
+   "before": "15 June 2019. (Note: The location of death is not specified in the provided text, but it is known that Franco Zeffirelli died in Rome, Italy.)",
+   "after": "15 June 2019"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__3",
+   "qid": "7ba9ad2f08d711ebbd9aac1f6bf848b6",
+   "before": "L\\u00ea Uy M\\u1ee5c",
+   "after": "Lê Uy Mục"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__3",
+   "qid": "f84125140bda11eba7f7acde48001122",
+   "before": "Woodland Hills, Los Angeles. (Note: The question is asking for the place of death, not the date of death.)",
+   "after": "Woodland Hills, Los Angeles"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__3",
+   "qid": "9453798e0bdb11eba7f7acde48001122",
+   "before": "Sariwon, Hwanghae, Korea. (Note: Sariwon is now in North Korea, but at the time of Yu Hyun-mok's birth, it was in South Korea.)",
+   "after": "Sariwon, Hwanghae, Korea"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__3",
+   "qid": "391991b008b711ebbd88ac1f6bf848b6",
+   "before": "Nazar\\u00edn",
+   "after": "Nazarín"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__1",
+   "qid": "7ba9ad2f08d711ebbd9aac1f6bf848b6",
+   "before": "L\\u00ea Uy M\\u1ee5c",
+   "after": "Lê Uy Mục"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__1",
+   "qid": "9453798e0bdb11eba7f7acde48001122",
+   "before": "Sariwon, Hwanghae, Korea. (Note: Sariwon is now in North Korea, but at the time of Yu Hyun-mok's birth, it was in South Korea.)",
+   "after": "Sariwon, Hwanghae, Korea"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__1",
+   "qid": "391991b008b711ebbd88ac1f6bf848b6",
+   "before": "Nazar\\u00edn",
+   "after": "Nazarín"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__1",
+   "qid": "713e94100bdb11eba7f7acde48001122",
+   "before": "1980. (Note: The exact location of Elliott Nugent's death is not specified in the provided text.)",
+   "after": "1980"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__2",
+   "qid": "b135816e0bdb11eba7f7acde48001122",
+   "before": "15 June 2019. (Note: The location of death is not mentioned in the text, but it is known that Franco Zeffirelli died in Rome, Italy.)",
+   "after": "15 June 2019"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__2",
+   "qid": "7ba9ad2f08d711ebbd9aac1f6bf848b6",
+   "before": "L\\u00ea Uy M\\u1ee5c",
+   "after": "Lê Uy Mục"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__2",
+   "qid": "9453798e0bdb11eba7f7acde48001122",
+   "before": "Sariwon, Hwanghae, Korea. (Note: Sariwon, Hwanghae, Korea is now part of North Korea.)",
+   "after": "Sariwon, Hwanghae, Korea"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__2",
+   "qid": "391991b008b711ebbd88ac1f6bf848b6",
+   "before": "Nazar\\u00edn",
+   "after": "Nazarín"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "qid": "58a73d6a0bdd11eba7f7acde48001122",
+   "before": "April 24, 1934. (Note: Forsaking All Others (1922 film) is not the same as Forsaking All Others (1934 film), which was directed by W.S. Van Dyke.)",
+   "after": "April 24, 1934"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "qid": "b135816e0bdb11eba7f7acde48001122",
+   "before": "15 June 2019. (Note: The location of death is not specified in the text, but it is known that Franco Zeffirelli died in Rome, Italy.)",
+   "after": "15 June 2019"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "qid": "7ba9ad2f08d711ebbd9aac1f6bf848b6",
+   "before": "L\\u00ea Uy M\\u1ee5c",
+   "after": "Lê Uy Mục"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "qid": "f84125140bda11eba7f7acde48001122",
+   "before": "Woodland Hills, Los Angeles. (Note: The question is asking for the place of death, not the date of death.)",
+   "after": "Woodland Hills, Los Angeles"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "qid": "9453798e0bdb11eba7f7acde48001122",
+   "before": "Sariwon, Hwanghae, Korea. (Note: Sariwon is now in North Korea, but at the time of Yu Hyun-mok's birth, it was in South Korea.)",
+   "after": "Sariwon, Hwanghae, Korea"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "qid": "391991b008b711ebbd88ac1f6bf848b6",
+   "before": "Nazar\\u00edn",
+   "after": "Nazarín"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "qid": "713e94100bdb11eba7f7acde48001122",
+   "before": "unknown. (Note: The director of film Professor Beware is Elliott Nugent. Elliott Nugent died on June 30, 1980. However, this information is not available in the given text.)",
+   "after": "unknown"
+  },
+  {
+   "config": "ircot_qa_llama_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "qid": "03f61f61088211ebbd6dac1f6bf848b6",
+   "before": "yes.  Mariano Argento is Argentine. Mariano de Mar\\u00eda is Argentine. Thus, they have the same nationality. So the answer",
+   "after": "yes"
+  }
+ ]
+}

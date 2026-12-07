@@ -1,0 +1,11 @@
+{
+  "source": "unsloth/Meta-Llama-3.1-8B-Instruct",
+  "revision": "a2856192dd7c25b842431f39c179a6c2c2f627d1",
+  "source_tokenizer_json_sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+  "changes": [
+    "merges written as 'a b' strings instead of ['a', 'b'] pairs",
+    "model.ignore_merges removed (was True)"
+  ],
+  "merges": 280147,
+  "vocab": 128000
+}

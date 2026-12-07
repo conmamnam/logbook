@@ -1,0 +1,9 @@
+{
+ "source": "Qwen/Qwen2.5-7B-Instruct",
+ "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+ "source_tokenizer_json_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+ "changes": [
+  "tokenizer_config.json: tokenizer_class Qwen2Tokenizer -> PreTrainedTokenizerFast (transformers 4.26 has no Qwen2Tokenizer; the fast tokenizer reads tokenizer.json unchanged)",
+  "chat_template removed (unused: IRCoT sends raw completions)"
+ ]
+}

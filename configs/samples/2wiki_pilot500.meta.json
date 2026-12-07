@@ -1,0 +1,24 @@
+{
+  "dataset": "2wiki",
+  "sample": "pilot500",
+  "source_split": "tuning",
+  "source_file": "datasets/2wiki/train_tuning_1000.json",
+  "source_sha256": "9f2323f46c6d66176febc471a55e7bd05b3924b0c1d08bd956c70bf8cb5ad2a5",
+  "source_rows": 1000,
+  "n": 500,
+  "stratify_by": "type",
+  "quotas": {
+    "comparison": 121,
+    "inference": 62,
+    "bridge_comparison": 109,
+    "compositional": 208
+  },
+  "seeds": {
+    "bridge_comparison": "42|2wiki|pilot500|bridge_comparison",
+    "comparison": "42|2wiki|pilot500|comparison",
+    "compositional": "42|2wiki|pilot500|compositional",
+    "inference": "42|2wiki|pilot500|inference"
+  },
+  "sha256": "506ac1abe61b7a2c70157a74e374cd3c1ae2ce5bdf96f2a4b343dc5e94d0d7e8",
+  "created_at": "2026-10-08T12:58:14+07:00"
+}

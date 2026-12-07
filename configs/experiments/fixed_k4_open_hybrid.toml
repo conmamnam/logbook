@@ -1,0 +1,28 @@
+# fixed four-hop Self-Ask baseline, Llama (post-lock)
+# See README.md, 'Systems'.
+
+[host]
+name = "route_select"
+operating_point = "accurate"
+tau = 1.0
+answer_rules = true
+decision = "v6"
+fewshot_version = "v5"
+mode = "standard"
+
+[host.single]
+top_k = 10
+rerank_candidates = 30
+fewshot_file = "configs/prompts/direct_fewshot_v5_{dataset}.txt"
+fewshot_sha256 = { hotpotqa = "6193e5c7f99216813f94cb1a0a7425f824745244d4feba666648a3ea9d7bc202", 2wiki = "590d3067691ae6c4250de73810525a9c87158c2c093b9a582d038a05dbb5308d", musique = "2b7df84a02d6f9a9a44a930cdef8727c40ed012aca5f96eedbb5c9cce5381753" }
+
+[host.multi]
+fixed_hops = 4
+max_rounds = 8
+top_k = 5
+rerank_candidates = 20
+
+[retrieval]
+method = "hybrid_open"
+fusion_depth = 100
+paragraphs = 50

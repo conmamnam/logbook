@@ -1,0 +1,352 @@
+{
+ "runs": 43,
+ "questions": 21500,
+ "identical": 21500,
+ "runs_with_settings_differences": [],
+ "per_run": [
+  {
+   "experiment": "engine_v8_open_hybrid",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v8_open_hybrid",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v8_open_hybrid_qwen",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v8_open_hybrid_qwen",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_open_hybrid",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_open_hybrid",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_open_hybrid_qwen",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_open_hybrid_qwen",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v6_open_hybrid",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v6_open_hybrid",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v6_open_hybrid_qwen",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v6_open_hybrid_qwen",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_gate_open_hybrid",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_gate_open_hybrid",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_gate_open_hybrid_qwen14",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_gate_open_hybrid_qwen",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_gate_open_hybrid_qwen",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_nostatus_open_hybrid",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_nostatus_open_hybrid",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_nostatus_open_hybrid_qwen14",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_nostatus_open_hybrid_qwen",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_nostatus_open_hybrid_qwen",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_noverifier_open_hybrid",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_noverifier_open_hybrid",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_noverifier_open_hybrid_qwen",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_noverifier_open_hybrid_qwen",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_open_bm25",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_open_bm25",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_open_bm25_qwen",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_open_bm25_qwen",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "engine_v9_open_hybrid_qwen14",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "fixed_k2_open_hybrid",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "fixed_k2_open_hybrid",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "fixed_k2_open_hybrid_qwen",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "fixed_k2_open_hybrid_qwen",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "fixed_k4_open_hybrid",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "fixed_k4_open_hybrid",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "fixed_k4_open_hybrid_qwen",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "fixed_k4_open_hybrid_qwen",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "noret",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "noret",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "noret_qwen",
+   "dataset": "2wiki",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  },
+  {
+   "experiment": "noret_qwen",
+   "dataset": "musique",
+   "settings_differences": [],
+   "questions": 500,
+   "identical": 500,
+   "mismatches": []
+  }
+ ]
+}

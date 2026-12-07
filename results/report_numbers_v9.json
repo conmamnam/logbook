@@ -1,0 +1,766 @@
+{
+ "note": "written by analysis/report_numbers_v9.py; descriptive, post hoc",
+ "cells": {
+  "llama_musique": {
+   "n": 500,
+   "behaviour": {
+    "questions": 500,
+    "hops_mean": 2.942,
+    "missing_refused_questions": 39,
+    "missing_refused_then_traceable": 18,
+    "missing_refused_then_withheld": 8,
+    "conflict_refusals": 51,
+    "withheld": 60,
+    "no_answer": 60,
+    "untraceable_answers": 49,
+    "unverified_answers": 183,
+    "answered": 440,
+    "derivation_unchecked_answers": 0,
+    "fact_status": {
+     "supported": 875,
+     "unknown": 491,
+     "conflicting": 105
+    },
+    "facts": 1471,
+    "malformed_facts": 301,
+    "verifications": 190,
+    "verified": 18,
+    "first_finalize_right": 144,
+    "drift": 11,
+    "virdr": 0.0763888888888889,
+    "stop_reasons": {
+     "max_rounds": 52,
+     "llm_stop": 388,
+     "insufficient_evidence": 60
+    }
+   },
+   "routes": {
+    "only_one_passes": 172,
+    "arbiter": 85,
+    "agreement_exact": 113,
+    "traceable_or_default": 66,
+    "none_passes": 35,
+    "single_abstained": 6,
+    "agreement_containment": 23
+   },
+   "selection": {
+    "arbiter": {
+     "right": 33.0,
+     "one_right": 42
+    },
+    "only_one_passes": {
+     "right": 43.0,
+     "one_right": 51
+    },
+    "traceable_or_default": {
+     "right": 10.0,
+     "one_right": 15
+    },
+    "agreement_containment": {
+     "right": 5.0,
+     "one_right": 12
+    },
+    "none_passes": {
+     "right": 5.0,
+     "one_right": 5
+    }
+   },
+   "tau_curve": [
+    {
+     "tau": 0.9,
+     "em": 0.278,
+     "exit_share": 0.496,
+     "prompt_tokens": 9634.84
+    },
+    {
+     "tau": 0.99,
+     "em": 0.288,
+     "exit_share": 0.294,
+     "prompt_tokens": 12704.236
+    },
+    {
+     "tau": 1.0,
+     "em": 0.312,
+     "exit_share": 0.0,
+     "prompt_tokens": 16518.69
+    }
+   ],
+   "replay_matches_trace_em": 500
+  },
+  "llama_2wiki": {
+   "n": 500,
+   "behaviour": {
+    "questions": 500,
+    "hops_mean": 2.652,
+    "missing_refused_questions": 31,
+    "missing_refused_then_traceable": 20,
+    "missing_refused_then_withheld": 2,
+    "conflict_refusals": 23,
+    "withheld": 18,
+    "no_answer": 18,
+    "untraceable_answers": 18,
+    "unverified_answers": 41,
+    "answered": 482,
+    "derivation_unchecked_answers": 221,
+    "fact_status": {
+     "supported": 1191,
+     "conflicting": 46,
+     "unknown": 89
+    },
+    "facts": 1326,
+    "malformed_facts": 46,
+    "verifications": 39,
+    "verified": 2,
+    "first_finalize_right": 333,
+    "drift": 7,
+    "virdr": 0.021021021021021023,
+    "stop_reasons": {
+     "llm_stop": 470,
+     "insufficient_evidence": 18,
+     "max_rounds": 12
+    }
+   },
+   "routes": {
+    "agreement_exact": 206,
+    "only_one_passes": 130,
+    "arbiter": 93,
+    "agreement_containment": 22,
+    "none_passes": 18,
+    "traceable_or_default": 24,
+    "agreement_exact_unproven": 4,
+    "single_abstained": 3
+   },
+   "selection": {
+    "arbiter": {
+     "right": 63.0,
+     "one_right": 84
+    },
+    "only_one_passes": {
+     "right": 72.0,
+     "one_right": 78
+    },
+    "agreement_containment": {
+     "right": 11.0,
+     "one_right": 13
+    },
+    "traceable_or_default": {
+     "right": 9.0,
+     "one_right": 9
+    },
+    "none_passes": {
+     "right": 4.0,
+     "one_right": 4
+    }
+   },
+   "tau_curve": [
+    {
+     "tau": 0.9,
+     "em": 0.63,
+     "exit_share": 0.326,
+     "prompt_tokens": 9506.68
+    },
+    {
+     "tau": 0.99,
+     "em": 0.658,
+     "exit_share": 0.154,
+     "prompt_tokens": 11414.932
+    },
+    {
+     "tau": 1.0,
+     "em": 0.684,
+     "exit_share": 0.0,
+     "prompt_tokens": 12885.226
+    }
+   ],
+   "replay_matches_trace_em": 500
+  },
+  "qwen_musique": {
+   "n": 500,
+   "behaviour": {
+    "questions": 500,
+    "hops_mean": 2.946,
+    "missing_refused_questions": 19,
+    "missing_refused_then_traceable": 7,
+    "missing_refused_then_withheld": 8,
+    "conflict_refusals": 53,
+    "withheld": 62,
+    "no_answer": 62,
+    "untraceable_answers": 18,
+    "unverified_answers": 216,
+    "answered": 438,
+    "derivation_unchecked_answers": 0,
+    "fact_status": {
+     "unknown": 496,
+     "supported": 874,
+     "conflicting": 103
+    },
+    "facts": 1473,
+    "malformed_facts": 240,
+    "verifications": 226,
+    "verified": 17,
+    "first_finalize_right": 156,
+    "drift": 13,
+    "virdr": 0.08333333333333333,
+    "stop_reasons": {
+     "max_rounds": 24,
+     "insufficient_evidence": 62,
+     "llm_stop": 414
+    }
+   },
+   "routes": {
+    "single_abstained": 25,
+    "only_one_passes": 189,
+    "none_passes": 51,
+    "agreement_exact": 77,
+    "agreement_containment": 34,
+    "arbiter": 83,
+    "traceable_or_default": 37,
+    "agreement_exact_unproven": 4
+   },
+   "selection": {
+    "only_one_passes": {
+     "right": 63.0,
+     "one_right": 66
+    },
+    "arbiter": {
+     "right": 27.0,
+     "one_right": 36
+    },
+    "agreement_containment": {
+     "right": 10.0,
+     "one_right": 14
+    },
+    "traceable_or_default": {
+     "right": 7.0,
+     "one_right": 8
+    },
+    "none_passes": {
+     "right": 1.0,
+     "one_right": 1
+    }
+   },
+   "tau_curve": [
+    {
+     "tau": 0.9,
+     "em": 0.29,
+     "exit_share": 0.376,
+     "prompt_tokens": 11850.548
+    },
+    {
+     "tau": 0.99,
+     "em": 0.304,
+     "exit_share": 0.24,
+     "prompt_tokens": 13985.802
+    },
+    {
+     "tau": 1.0,
+     "em": 0.324,
+     "exit_share": 0.0,
+     "prompt_tokens": 17168.754
+    }
+   ],
+   "replay_matches_trace_em": 500
+  },
+  "qwen_2wiki": {
+   "n": 500,
+   "behaviour": {
+    "questions": 500,
+    "hops_mean": 2.692,
+    "missing_refused_questions": 9,
+    "missing_refused_then_traceable": 3,
+    "missing_refused_then_withheld": 1,
+    "conflict_refusals": 22,
+    "withheld": 21,
+    "no_answer": 21,
+    "untraceable_answers": 7,
+    "unverified_answers": 64,
+    "answered": 479,
+    "derivation_unchecked_answers": 221,
+    "fact_status": {
+     "supported": 1204,
+     "conflicting": 40,
+     "unknown": 102
+    },
+    "facts": 1346,
+    "malformed_facts": 47,
+    "verifications": 52,
+    "verified": 4,
+    "first_finalize_right": 317,
+    "drift": 5,
+    "virdr": 0.015772870662460567,
+    "stop_reasons": {
+     "llm_stop": 473,
+     "insufficient_evidence": 21,
+     "max_rounds": 6
+    }
+   },
+   "routes": {
+    "single_abstained": 21,
+    "agreement_exact": 147,
+    "only_one_passes": 194,
+    "traceable_or_default": 17,
+    "arbiter": 74,
+    "agreement_containment": 37,
+    "agreement_exact_unproven": 2,
+    "none_passes": 8
+   },
+   "selection": {
+    "single_abstained": {
+     "right": 3.0,
+     "one_right": 3
+    },
+    "traceable_or_default": {
+     "right": 15.0,
+     "one_right": 16
+    },
+    "arbiter": {
+     "right": 33.0,
+     "one_right": 51
+    },
+    "agreement_containment": {
+     "right": 29.0,
+     "one_right": 30
+    },
+    "only_one_passes": {
+     "right": 102.0,
+     "one_right": 109
+    },
+    "none_passes": {
+     "right": 2.0,
+     "one_right": 4
+    }
+   },
+   "tau_curve": [
+    {
+     "tau": 0.9,
+     "em": 0.588,
+     "exit_share": 0.28,
+     "prompt_tokens": 11005.568
+    },
+    {
+     "tau": 0.99,
+     "em": 0.606,
+     "exit_share": 0.13,
+     "prompt_tokens": 12772.538
+    },
+    {
+     "tau": 1.0,
+     "em": 0.62,
+     "exit_share": 0.0,
+     "prompt_tokens": 14031.436
+    }
+   ],
+   "replay_matches_trace_em": 500
+  }
+ },
+ "ablations": {
+  "llama_musique": {
+   "logbook": {
+    "branch_em": 0.282,
+    "full_em": 0.312,
+    "branch_tokens": 12713.248,
+    "full_tokens": 16518.69
+   },
+   "plain_self_ask": {
+    "branch_em": 0.274,
+    "full_em": 0.294,
+    "branch_vs_logbook": {
+     "diff": -0.8,
+     "lo": -5.0,
+     "hi": 3.4000000000000004,
+     "better": 55,
+     "worse": 59,
+     "p": 0.7788760920027012
+    },
+    "full_vs_logbook": {
+     "diff": -1.7999999999999998,
+     "lo": -5.4,
+     "hi": 1.7999999999999998,
+     "better": 37,
+     "worse": 46,
+     "p": 0.379999396411918
+    },
+    "branch_tokens": 8205.25,
+    "full_tokens": 12293.416,
+    "withheld": 0
+   },
+   "gate": {
+    "branch_em": 0.2,
+    "full_em": 0.294,
+    "branch_vs_logbook": {
+     "diff": -8.200000000000001,
+     "lo": -10.8,
+     "hi": -5.800000000000001,
+     "better": 1,
+     "worse": 42,
+     "p": 1.000444171950221e-11
+    },
+    "full_vs_logbook": {
+     "diff": -1.7999999999999998,
+     "lo": -3.8,
+     "hi": 0.2,
+     "better": 8,
+     "worse": 17,
+     "p": 0.10775214433670044
+    },
+    "branch_tokens": 14830.502,
+    "full_tokens": 18160.088,
+    "withheld": 250
+   },
+   "nostatus": {
+    "branch_em": 0.27,
+    "full_em": 0.316,
+    "branch_vs_logbook": {
+     "diff": -1.2,
+     "lo": -3.8,
+     "hi": 1.4000000000000001,
+     "better": 21,
+     "worse": 27,
+     "p": 0.4708790136217118
+    },
+    "full_vs_logbook": {
+     "diff": 0.4,
+     "lo": -2.0,
+     "hi": 2.8000000000000003,
+     "better": 21,
+     "worse": 19,
+     "p": 0.8746293123804207
+    },
+    "branch_tokens": 11717.43,
+    "full_tokens": 15523.308,
+    "withheld": 75
+   }
+  },
+  "llama_2wiki": {
+   "logbook": {
+    "branch_em": 0.662,
+    "full_em": 0.684,
+    "branch_tokens": 9832.466,
+    "full_tokens": 12885.226
+   },
+   "plain_self_ask": {
+    "branch_em": 0.57,
+    "full_em": 0.608,
+    "branch_vs_logbook": {
+     "diff": -9.2,
+     "lo": -13.600000000000001,
+     "hi": -4.8,
+     "better": 42,
+     "worse": 88,
+     "p": 6.738406993240526e-05
+    },
+    "full_vs_logbook": {
+     "diff": -7.6,
+     "lo": -11.200000000000001,
+     "hi": -3.8,
+     "better": 28,
+     "worse": 66,
+     "p": 0.00011112062020663297
+    },
+    "branch_tokens": 7115.12,
+    "full_tokens": 10181.414,
+    "withheld": 0
+   },
+   "gate": {
+    "branch_em": 0.64,
+    "full_em": 0.676,
+    "branch_vs_logbook": {
+     "diff": -2.1999999999999997,
+     "lo": -3.5999999999999996,
+     "hi": -1.0,
+     "better": 0,
+     "worse": 11,
+     "p": 0.0009765625
+    },
+    "full_vs_logbook": {
+     "diff": -0.8,
+     "lo": -1.7999999999999998,
+     "hi": 0.0,
+     "better": 1,
+     "worse": 5,
+     "p": 0.21875
+    },
+    "branch_tokens": 10221.498,
+    "full_tokens": 13219.298,
+    "withheld": 61
+   },
+   "nostatus": {
+    "branch_em": 0.644,
+    "full_em": 0.67,
+    "branch_vs_logbook": {
+     "diff": -1.7999999999999998,
+     "lo": -4.3999999999999995,
+     "hi": 0.8,
+     "better": 18,
+     "worse": 27,
+     "p": 0.23269319190831084
+    },
+    "full_vs_logbook": {
+     "diff": -1.4000000000000001,
+     "lo": -3.4000000000000004,
+     "hi": 0.6,
+     "better": 10,
+     "worse": 17,
+     "p": 0.24778856337070465
+    },
+    "branch_tokens": 9438.994,
+    "full_tokens": 12444.404,
+    "withheld": 24
+   }
+  },
+  "qwen_musique": {
+   "logbook": {
+    "branch_em": 0.298,
+    "full_em": 0.324,
+    "branch_tokens": 12784.03,
+    "full_tokens": 17168.754
+   },
+   "plain_self_ask": {
+    "branch_em": 0.146,
+    "full_em": 0.184,
+    "branch_vs_logbook": {
+     "diff": -15.2,
+     "lo": -19.400000000000002,
+     "hi": -11.0,
+     "better": 24,
+     "worse": 100,
+     "p": 3.1933211380352095e-12
+    },
+    "full_vs_logbook": {
+     "diff": -14.000000000000002,
+     "lo": -18.2,
+     "hi": -9.8,
+     "better": 28,
+     "worse": 98,
+     "p": 2.6876327763532756e-10
+    },
+    "branch_tokens": 7017.702,
+    "full_tokens": 10416.526,
+    "withheld": 0
+   },
+   "gate": {
+    "branch_em": 0.212,
+    "full_em": 0.288,
+    "branch_vs_logbook": {
+     "diff": -8.6,
+     "lo": -11.200000000000001,
+     "hi": -6.2,
+     "better": 2,
+     "worse": 45,
+     "p": 1.6044054973463062e-11
+    },
+    "full_vs_logbook": {
+     "diff": -3.5999999999999996,
+     "lo": -5.800000000000001,
+     "hi": -1.6,
+     "better": 5,
+     "worse": 23,
+     "p": 0.0009122341871261597
+    },
+    "branch_tokens": 15728.282,
+    "full_tokens": 19625.15,
+    "withheld": 279
+   },
+   "nostatus": {
+    "branch_em": 0.284,
+    "full_em": 0.306,
+    "branch_vs_logbook": {
+     "diff": -1.4000000000000001,
+     "lo": -4.2,
+     "hi": 1.4000000000000001,
+     "better": 21,
+     "worse": 28,
+     "p": 0.3916029105474905
+    },
+    "full_vs_logbook": {
+     "diff": -1.7999999999999998,
+     "lo": -4.3999999999999995,
+     "hi": 0.8,
+     "better": 16,
+     "worse": 25,
+     "p": 0.21102359760880063
+    },
+    "branch_tokens": 11747.088,
+    "full_tokens": 16064.94,
+    "withheld": 69
+   }
+  },
+  "qwen_2wiki": {
+   "logbook": {
+    "branch_em": 0.626,
+    "full_em": 0.62,
+    "branch_tokens": 10308.606,
+    "full_tokens": 14031.436
+   },
+   "plain_self_ask": {
+    "branch_em": 0.402,
+    "full_em": 0.454,
+    "branch_vs_logbook": {
+     "diff": -22.400000000000002,
+     "lo": -27.200000000000003,
+     "hi": -17.599999999999998,
+     "better": 32,
+     "worse": 144,
+     "p": 3.620151058555655e-18
+    },
+    "full_vs_logbook": {
+     "diff": -16.6,
+     "lo": -21.2,
+     "hi": -12.0,
+     "better": 34,
+     "worse": 117,
+     "p": 7.202458887347566e-12
+    },
+    "branch_tokens": 6319.904,
+    "full_tokens": 9382.038,
+    "withheld": 0
+   },
+   "gate": {
+    "branch_em": 0.566,
+    "full_em": 0.598,
+    "branch_vs_logbook": {
+     "diff": -6.0,
+     "lo": -8.200000000000001,
+     "hi": -4.0,
+     "better": 0,
+     "worse": 30,
+     "p": 1.862645149230957e-09
+    },
+    "full_vs_logbook": {
+     "diff": -2.1999999999999997,
+     "lo": -4.0,
+     "hi": -0.6,
+     "better": 4,
+     "worse": 15,
+     "p": 0.0192108154296875
+    },
+    "branch_tokens": 11192.098,
+    "full_tokens": 14901.432,
+    "withheld": 86
+   },
+   "nostatus": {
+    "branch_em": 0.62,
+    "full_em": 0.616,
+    "branch_vs_logbook": {
+     "diff": -0.6,
+     "lo": -2.8000000000000003,
+     "hi": 1.7999999999999998,
+     "better": 16,
+     "worse": 19,
+     "p": 0.7358788008568808
+    },
+    "full_vs_logbook": {
+     "diff": -0.4,
+     "lo": -2.8000000000000003,
+     "hi": 2.0,
+     "better": 17,
+     "worse": 19,
+     "p": 0.8679394004284404
+    },
+    "branch_tokens": 9956.728,
+    "full_tokens": 13705.208,
+    "withheld": 22
+   }
+  }
+ },
+ "robustness": {
+  "musique": {
+   "Logbook": {
+    "llama": 0.312,
+    "qwen": 0.324
+   },
+   "IRCoT": {
+    "llama": 0.298,
+    "qwen": 0.192
+   },
+   "no-retrieval": {
+    "llama": 0.074,
+    "qwen": 0.038
+   },
+   "fixed-k=2": {
+    "llama": 0.242,
+    "qwen": 0.116
+   },
+   "fixed-k=4": {
+    "llama": 0.146,
+    "qwen": 0.126
+   },
+   "plain Self-Ask (same retriever)": {
+    "llama": 0.274,
+    "qwen": 0.146
+   },
+   "Logbook with gate": {
+    "llama": 0.2,
+    "qwen": 0.212
+   },
+   "Logbook, status hidden": {
+    "llama": 0.27,
+    "qwen": 0.284
+   },
+   "Iter-RetGen": {
+    "llama": 0.276,
+    "qwen": 0.174
+   },
+   "FLARE": {
+    "llama": 0.318,
+    "qwen": 0.18
+   },
+   "TASR": {
+    "llama": 0.078,
+    "qwen": 0.08
+   },
+   "Search-R1": {
+    "qwen": 0.284
+   }
+  },
+  "2wiki": {
+   "Logbook": {
+    "llama": 0.684,
+    "qwen": 0.62
+   },
+   "IRCoT": {
+    "llama": 0.682,
+    "qwen": 0.596
+   },
+   "no-retrieval": {
+    "llama": 0.286,
+    "qwen": 0.252
+   },
+   "fixed-k=2": {
+    "llama": 0.584,
+    "qwen": 0.342
+   },
+   "fixed-k=4": {
+    "llama": 0.46,
+    "qwen": 0.28
+   },
+   "plain Self-Ask (same retriever)": {
+    "llama": 0.57,
+    "qwen": 0.402
+   },
+   "Logbook with gate": {
+    "llama": 0.64,
+    "qwen": 0.566
+   },
+   "Logbook, status hidden": {
+    "llama": 0.644,
+    "qwen": 0.62
+   },
+   "Iter-RetGen": {
+    "llama": 0.608,
+    "qwen": 0.432
+   },
+   "FLARE": {
+    "llama": 0.636,
+    "qwen": 0.504
+   },
+   "TASR": {
+    "llama": 0.306,
+    "qwen": 0.33
+   },
+   "Search-R1": {
+    "qwen": 0.596
+   }
+  }
+ }
+}

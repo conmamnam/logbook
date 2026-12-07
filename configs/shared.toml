@@ -1,0 +1,49 @@
+# Settings shared by every run (models, retrieval, LLM options).
+
+[project]
+uuid_namespace = "2a554f4d-bc40-492b-b380-fa9812960c8f"
+seed = 42
+
+[ingest]
+build_info_dir = "data/build_info"
+
+[qdrant]
+url = "http://127.0.0.1:6333"
+upsert_batch_size = 256
+payload_fields = ["question_id", "title", "paragraph_index", "sentence_index", "text"]
+
+[embedding]
+model = "intfloat/e5-base-v2"
+dimension = 768
+passage_prefix = "passage: "
+query_prefix = "query: "
+title_template = "{title}: {text}"
+batch_size = 128
+
+[sparse]
+model = "Qdrant/bm25"
+use_title = true
+
+[llm]
+url = "http://127.0.0.1:11434"
+model = "llama3.1:8b-instruct-q8_0"
+model_digest = "b158ded76fa05be6bce8a682099ce5df8c5571340a04cf63a2923464679db576"
+temperature = 0
+num_ctx = 16384
+num_predict = 160
+
+[nli]
+model = "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli"
+revision = "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7"
+max_length = 256
+batch_size = 16
+
+[rerank]
+model = "BAAI/bge-reranker-v2-m3"
+revision = "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+max_length = 512
+batch_size = 16
+
+[open_corpus]
+qdrant_url = "http://127.0.0.1:6353"
+es_url = "http://127.0.0.1:9200"

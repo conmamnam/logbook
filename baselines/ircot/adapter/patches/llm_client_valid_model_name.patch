@@ -1,0 +1,10 @@
+--- a/commaqa/models/llm_client_generator.py	2026-11-07 17:42:39
++++ b/commaqa/models/llm_client_generator.py	2026-11-07 17:42:39
+@@ -166,6 +166,7 @@
+             "flan-t5-xl",
+             "flan-t5-xxl",
+             "ul2",
++            "Meta-Llama-3.1-8B-Instruct",  # added by baselines/ircot/adapter (Llama through Ollama)
+         ]
+         model_name_ = model_name
+         if "/" in model_name:

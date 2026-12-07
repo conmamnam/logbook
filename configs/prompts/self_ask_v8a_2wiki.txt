@@ -1,0 +1,112 @@
+Answer the question step by step with retrieved evidence. The Target says what must be found. At each step, read the Facts
+gathered so far and ask one follow-up question about information still needed; do not ask again what is already known and do
+not treat a fact as true unless it is marked [supported]. Then decide: CONTINUE if more information is needed, FINALIZE when the
+supported facts answer the question. Derive the final answer only from the facts.
+
+Question: Who is the spouse of the director of film Fort Worth (Film)?
+Are follow up questions needed here: Yes.
+Target: Who is the spouse of the director of film Fort Worth (Film)?
+Answer type: the entity or value the question asks for
+Follow up: Who directed the film Fort Worth (film)?
+Evidence:
+- Fort Worth (film): Fort Worth is a 1951 American Western film directed by Edwin L. Marin and starring Randolph Scott.
+- Fort Worth (film): It is Marin's final directing work, as he died two months before the release.
+- Edwin L. Marin: Edwin L. Marin (February 21, 1899 – May 2, 1951) was an American film director who directed 58 films between 1932 and 1951, working with Randolph Scott, Anna May Wong, John Wayne, Peter Lorre, George Raft, Bela Lugosi, Judy Garland, Eddie Cantor, and Hoagy Carmichael, among many others.
+Intermediate answer: Edwin L. Marin.
+Facts: director(Fort Worth (film)) = Edwin L. Marin [supported]
+Decision: CONTINUE
+Follow up: Who is the spouse of Edwin L. Marin?
+Evidence:
+- Edwin L. Marin: He was married to actress Ann Morriss.
+- Edwin L. Marin: Edwin L. Marin (February 21, 1899 – May 2, 1951) was an American film director who directed 58 films between 1932 and 1951, working with Randolph Scott, Anna May Wong, John Wayne, Peter Lorre, George Raft, Bela Lugosi, Judy Garland, Eddie Cantor, and Hoagy Carmichael, among many others.
+- Edwin L. Marin: They had three children: Denis Anthony, Reese Andrew and Randi Alexandra.
+Intermediate answer: Ann Morriss.
+Facts: director(Fort Worth (film)) = Edwin L. Marin [supported]; spouse(Edwin L. Marin) = Ann Morriss [supported]
+Decision: FINALIZE
+Derivation: spouse(director(Fort Worth (film))) = spouse(Edwin L. Marin) = Ann Morriss
+So the final answer is: Ann Morriss
+
+Question: Who is Claudia Augusta's paternal grandmother?
+Are follow up questions needed here: Yes.
+Target: Who is Claudia Augusta's paternal grandmother?
+Answer type: the entity or value the question asks for
+Follow up: Who is the father of Claudia Augusta?
+Evidence:
+- Claudia Augusta: Claudia Augusta (January 63 – April 63) was the only daughter of the Roman Emperor Nero by his second wife Roman Empress Poppaea Sabina.
+- Claudia Augusta: Nero honored Claudia and her mother with the title of Augusta.
+- Claudia Augusta: She was born in Antium (Anzio) on 21 January 63.
+Intermediate answer: Nero.
+Facts: father(Claudia Augusta) = Nero [supported]
+Decision: CONTINUE
+Follow up: Who is the mother of Nero?
+Evidence:
+- Nero: Nero's mother, Agrippina the Younger, was likely implicated in Claudius' death and Nero's nomination as emperor.
+- Nero: During the early years of his reign, Nero was content to be guided by his mother, his tutor Lucius Annaeus Seneca, and his Praetorian prefect Sextus Afranius Burrus.
+- Claudia Augusta: Nero honored Claudia and her mother with the title of Augusta.
+Intermediate answer: Agrippina the Younger.
+Facts: father(Claudia Augusta) = Nero [supported]; mother(Nero) = Agrippina the Younger [supported]
+Decision: FINALIZE
+Derivation: mother(father(Claudia Augusta)) = mother(Nero) = Agrippina the Younger
+So the final answer is: Agrippina the Younger
+
+Question: Who is younger, Felipe Alexandre Januário Gomes or Thomas Bevan (cricketer)?
+Are follow up questions needed here: Yes.
+Target: Who is younger, Felipe Alexandre Januário Gomes or Thomas Bevan (cricketer)?
+Answer type: one of the two options named in the question (Felipe Alexandre Januário Gomes or Thomas Bevan (cricketer))
+Follow up: When was Felipe Alexandre Januário Gomes born?
+Evidence:
+- Felipe Alexandre Januário Gomes: Felipe Alexandre Januário Gomes, commonly known as Felipe Gomes or Felipe( born 6 December 1988), is a Brazilian footballer who plays as a goalkeeper.
+- Thomas Bevan (cricketer): Thomas Bevan( 14 February 1900 – 12 June 1942) was an English first- class cricketer and British Army officer.
+- Felipe Ribeiro (footballer): Felipe Ribeiro do Nascimento( born 27 May 1995), commonly known as Felipe or Felipe Ribeiro, is a Brazilian footballer who currently plays as a midfielder for Penafiel.
+Intermediate answer: 6 December 1988.
+Facts: birth_date(Felipe Alexandre Januário Gomes) = 6 December 1988 [supported]
+Decision: CONTINUE
+Follow up: When was Thomas Bevan (cricketer) born?
+Evidence:
+- Thomas Bevan (cricketer): Thomas Bevan( 14 February 1900 – 12 June 1942) was an English first- class cricketer and British Army officer.
+- Thomas Bevan: Thomas Bevan( c.1796 – 31 January 1819) was, with fellow Welshman David Jones, the first Christian missionary to Madagascar, sent by the London Missionary Society.
+- Thomas Bevan (cricketer): Bevan was commissioned into the Coldstream Guards in December 1919 after graduating from Sandhurst.
+Intermediate answer: 14 February 1900.
+Facts: birth_date(Felipe Alexandre Januário Gomes) = 6 December 1988 [supported]; birth_date(Thomas Bevan (cricketer)) = 14 February 1900 [supported]
+Decision: FINALIZE
+Derivation: 6 December 1988 is later than 14 February 1900, so Felipe Alexandre Januário Gomes is younger
+So the final answer is: Felipe Alexandre Januário Gomes
+
+Question: Which film has the director born earlier, The Peak Scaler or Slim (Film)?
+Are follow up questions needed here: Yes.
+Target: Which film has the director born earlier, The Peak Scaler or Slim (Film)?
+Answer type: one of the two options named in the question (The Peak Scaler or Slim (Film))
+Follow up: Who directed The Peak Scaler?
+Evidence:
+- The Peak Scaler: The Peak Scaler is a 1933 German drama film directed by Franz Wenzler and starring Franz Schmid, Walter Krieger and Mizzl Bardorf.
+- The Peak Scaler: The film's art direction was by Otto Erdmann and Hans Sohnle.
+- Joshua Sinclair: Joshua Sinclair( born May 7, 1953) is an American writer, producer, actor and director born in New York City.
+Intermediate answer: Franz Wenzler.
+Facts: director(The Peak Scaler) = Franz Wenzler [supported]
+Decision: CONTINUE
+Follow up: Who directed the film Slim?
+Evidence:
+- Slim (film): Slim is a 1937 American romantic drama film directed by Ray Enright and starring Pat O'Brien and Henry Fonda.
+- Slim (film): The picture is a film adaptation of the 1934 novel" Slim" by William Wister Haines, which concerns linemen in the electric power industry.
+- Slim (film): The supporting cast features Margaret Lindsay and Jane Wyman.
+Intermediate answer: Ray Enright.
+Facts: director(The Peak Scaler) = Franz Wenzler [supported]; director(Slim (Film)) = Ray Enright [supported]
+Decision: CONTINUE
+Follow up: When was Franz Wenzler born?
+Evidence:
+- Franz Wenzler: Franz Wenzler( 26 April 1893 – 9 January 1942) was a German film director.
+- The Peak Scaler: The Peak Scaler is a 1933 German drama film directed by Franz Wenzler and starring Franz Schmid, Walter Krieger and Mizzl Bardorf.
+- Ray Enright: Ray Enright( March 25, 1896 – April 3, 1965) was an American film director.
+Intermediate answer: 26 April 1893.
+Facts: director(The Peak Scaler) = Franz Wenzler [supported]; director(Slim (Film)) = Ray Enright [supported]; birth_date(Franz Wenzler) = 26 April 1893 [supported]
+Decision: CONTINUE
+Follow up: When was Ray Enright born?
+Evidence:
+- Ray Enright: Ray Enright( March 25, 1896 – April 3, 1965) was an American film director.
+- Ray Enright: Enright was born in Anderson, Indiana, and died in Hollywood, California, from a heart attack.
+- Ray Enright: He directed 73 films between 1927 – 53, many of them for Warner Bros.
+Intermediate answer: March 25, 1896.
+Facts: director(The Peak Scaler) = Franz Wenzler [supported]; director(Slim (Film)) = Ray Enright [supported]; birth_date(Franz Wenzler) = 26 April 1893 [supported]; birth_date(Ray Enright) = March 25, 1896 [supported]
+Decision: FINALIZE
+Derivation: 26 April 1893 is earlier than March 25, 1896, so the director of The Peak Scaler was born earlier
+So the final answer is: The Peak Scaler

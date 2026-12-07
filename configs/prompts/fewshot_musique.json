@@ -1,0 +1,86 @@
+{
+  "dataset": "musique",
+  "rule": "Candidates in the order of runs/fewshot/<dataset>_candidates.json (shuffled with the seed, filtered by static conditions). The first candidate of each group is taken; only candidates with wrong labels are skipped (reason recorded in skipped). Follow-ups and intermediate answers are written by a person. If a hop has no gold sentence in the BM25 top-3, the next candidate is taken; follow-ups are never rewritten to get into the top-3.",
+  "skipped": [
+    {
+      "question_id": "musique:7dfbe6e97044",
+      "group": "2hop",
+      "reason": "The evidence of hop 2 (\"first in El Dorado County and the next year in Jackson, Amador County\") does not say that the two counties border each other."
+    },
+    {
+      "question_id": "musique:ea2fc989db74",
+      "group": "2hop",
+      "reason": "Contradictory labels: the club is in the Democratic Republic of the Congo, but the hop-2 answer comes from the page of the Republic of the Congo."
+    }
+  ],
+  "examples": [
+    {
+      "question_id": "musique:7a40b8404ebd",
+      "hops": [
+        {
+          "follow_up": "Where was Nguyễn Huy Thiệp born?",
+          "intermediate_answer": "Hanoi."
+        },
+        {
+          "follow_up": "Where was the capital before Hanoi?",
+          "intermediate_answer": "Saigon."
+        }
+      ],
+      "final_answer": "Saigon"
+    },
+    {
+      "question_id": "musique:e6f427a8532d",
+      "hops": [
+        {
+          "follow_up": "Which team did Percy Hooper play for?",
+          "intermediate_answer": "Tottenham Hotspur."
+        },
+        {
+          "follow_up": "When was the last time Tottenham Hotspur won a trophy?",
+          "intermediate_answer": "2015."
+        }
+      ],
+      "final_answer": "2015"
+    },
+    {
+      "question_id": "musique:c42634c1ebbe",
+      "hops": [
+        {
+          "follow_up": "Where did Andy sail to in The Office?",
+          "intermediate_answer": "The Caribbean."
+        },
+        {
+          "follow_up": "Who captured the Malakoff?",
+          "intermediate_answer": "The French."
+        },
+        {
+          "follow_up": "When did the French come to the Caribbean?",
+          "intermediate_answer": "1625."
+        }
+      ],
+      "final_answer": "1625"
+    },
+    {
+      "question_id": "musique:31d08db45bc9",
+      "hops": [
+        {
+          "follow_up": "Where is the headquarters of Hunter Industries?",
+          "intermediate_answer": "San Marcos, California."
+        },
+        {
+          "follow_up": "Which county is San Marcos, California in?",
+          "intermediate_answer": "San Diego County."
+        },
+        {
+          "follow_up": "Where was Some Like It Hot filmed?",
+          "intermediate_answer": "California."
+        },
+        {
+          "follow_up": "In what country is Four Corners, San Diego County, California?",
+          "intermediate_answer": "United States."
+        }
+      ],
+      "final_answer": "United States"
+    }
+  ]
+}

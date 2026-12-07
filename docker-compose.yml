@@ -1,0 +1,20 @@
+# Services for the open-corpus runs, at the versions used in the paper.
+#   qdrant:        E5 paragraph vectors of the open corpora (collections <dataset>_open_paragraphs), port 6353
+#   elasticsearch: IRCoT's BM25 index (upstream retriever_server/build_index.py), port 9200; used by Logbook's hybrid
+#                  retriever and by every baseline
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.19.0
+    ports:
+      - "6353:6333"
+    volumes:
+      - ./data/qdrant_open:/qdrant/storage
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:7.10.2
+    environment:
+      - discovery.type=single-node
+      - ES_JAVA_OPTS=-Xms4g -Xmx4g
+    ports:
+      - "9200:9200"
+    volumes:
+      - ./data/elasticsearch:/usr/share/elasticsearch/data

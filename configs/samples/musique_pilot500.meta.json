@@ -1,0 +1,28 @@
+{
+  "dataset": "musique",
+  "sample": "pilot500",
+  "source_split": "tuning",
+  "source_file": "datasets/musique/musique_ans_v1.0_train_tuning_1000.jsonl",
+  "source_sha256": "c25f31fb91cbc50b62848f100e95f0bb603181dffcb6b9a399aa4a40cd912c1d",
+  "source_rows": 1000,
+  "n": 500,
+  "stratify_by": "type",
+  "quotas": {
+    "4hop2": 14,
+    "3hop2": 39,
+    "3hop1": 117,
+    "2hop": 259,
+    "4hop1": 51,
+    "4hop3": 20
+  },
+  "seeds": {
+    "2hop": "42|musique|pilot500|2hop",
+    "3hop1": "42|musique|pilot500|3hop1",
+    "3hop2": "42|musique|pilot500|3hop2",
+    "4hop1": "42|musique|pilot500|4hop1",
+    "4hop2": "42|musique|pilot500|4hop2",
+    "4hop3": "42|musique|pilot500|4hop3"
+  },
+  "sha256": "0e3ed4e8bceee6c059d085b7fdcf8b1cafaf91d7b59d439f7bb33b083d1ff410",
+  "created_at": "2026-10-08T12:58:32+07:00"
+}

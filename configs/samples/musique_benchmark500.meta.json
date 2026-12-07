@@ -1,0 +1,38 @@
+{
+  "dataset": "musique",
+  "sample": "benchmark500",
+  "source_split": "dev",
+  "source_file": "datasets/musique/musique_ans_v1.0_dev.jsonl",
+  "source_sha256": "15fa63794d18a94ce12411aca6e2327e65b6e83b0b1490efab3f1962e48abf3b",
+  "dev_questions": 2417,
+  "excluded": {
+    "ircot_demonstration": 0,
+    "shares_component_with_a_few_shot_example": 0,
+    "in_an_earlier_sample": 899
+  },
+  "excluded_samples": [
+    "final500",
+    "ircot500"
+  ],
+  "n": 500,
+  "stratify_by": "type",
+  "quotas": {
+    "3hop1": 117,
+    "2hop": 259,
+    "4hop3": 20,
+    "3hop2": 40,
+    "4hop1": 51,
+    "4hop2": 13
+  },
+  "seeds": {
+    "2hop": "42|musique|benchmark500|2hop",
+    "3hop1": "42|musique|benchmark500|3hop1",
+    "3hop2": "42|musique|benchmark500|3hop2",
+    "4hop1": "42|musique|benchmark500|4hop1",
+    "4hop2": "42|musique|benchmark500|4hop2",
+    "4hop3": "42|musique|benchmark500|4hop3"
+  },
+  "sha256": "4a156d834aa4175505f65e86562ca1fc1a00afcdbf2022475a984520c42d27a4",
+  "sealed": "question_ids only; not to be read before the decisive test of engine v9",
+  "created_at": "2026-11-27T18:21:28+07:00"
+}

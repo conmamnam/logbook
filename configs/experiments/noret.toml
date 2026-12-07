@@ -1,0 +1,9 @@
+# no retrieval (closed-book), Llama (post-lock)
+# See README.md, 'Systems'.
+
+[host]
+name = "direct"
+top_k = 0
+
+[retrieval]
+method = "none"

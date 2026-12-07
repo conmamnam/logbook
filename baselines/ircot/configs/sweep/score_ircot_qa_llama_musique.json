@@ -1,0 +1,376 @@
+{
+ "prefix": "ircot_qa_llama_musique",
+ "configs": [
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__2___distractor_count__1",
+   "bm25_retrieval_count": 2,
+   "distractor_count": 1,
+   "f1_cut": 0.337,
+   "em_cut": 0.24,
+   "f1_upstream": 0.337,
+   "em_upstream": 0.24,
+   "answers_cut": 3
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__2___distractor_count__2",
+   "bm25_retrieval_count": 2,
+   "distractor_count": 2,
+   "f1_cut": 0.326,
+   "em_cut": 0.24,
+   "f1_upstream": 0.326,
+   "em_upstream": 0.24,
+   "answers_cut": 3
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__2___distractor_count__3",
+   "bm25_retrieval_count": 2,
+   "distractor_count": 3,
+   "f1_cut": 0.348,
+   "em_cut": 0.25,
+   "f1_upstream": 0.348,
+   "em_upstream": 0.25,
+   "answers_cut": 3
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__4___distractor_count__1",
+   "bm25_retrieval_count": 4,
+   "distractor_count": 1,
+   "f1_cut": 0.367,
+   "em_cut": 0.26,
+   "f1_upstream": 0.367,
+   "em_upstream": 0.26,
+   "answers_cut": 2
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__4___distractor_count__2",
+   "bm25_retrieval_count": 4,
+   "distractor_count": 2,
+   "f1_cut": 0.418,
+   "em_cut": 0.32,
+   "f1_upstream": 0.413,
+   "em_upstream": 0.31,
+   "answers_cut": 4
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__4___distractor_count__3",
+   "bm25_retrieval_count": 4,
+   "distractor_count": 3,
+   "f1_cut": 0.404,
+   "em_cut": 0.3,
+   "f1_upstream": 0.404,
+   "em_upstream": 0.3,
+   "answers_cut": 0
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1",
+   "bm25_retrieval_count": 6,
+   "distractor_count": 1,
+   "f1_cut": 0.403,
+   "em_cut": 0.28,
+   "f1_upstream": 0.403,
+   "em_upstream": 0.28,
+   "answers_cut": 2
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__2",
+   "bm25_retrieval_count": 6,
+   "distractor_count": 2,
+   "f1_cut": 0.365,
+   "em_cut": 0.27,
+   "f1_upstream": 0.365,
+   "em_upstream": 0.27,
+   "answers_cut": 3
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__3",
+   "bm25_retrieval_count": 6,
+   "distractor_count": 3,
+   "f1_cut": 0.376,
+   "em_cut": 0.28,
+   "f1_upstream": 0.377,
+   "em_upstream": 0.28,
+   "answers_cut": 3
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__1",
+   "bm25_retrieval_count": 8,
+   "distractor_count": 1,
+   "f1_cut": 0.324,
+   "em_cut": 0.22,
+   "f1_upstream": 0.325,
+   "em_upstream": 0.22,
+   "answers_cut": 4
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__2",
+   "bm25_retrieval_count": 8,
+   "distractor_count": 2,
+   "f1_cut": 0.344,
+   "em_cut": 0.23,
+   "f1_upstream": 0.345,
+   "em_upstream": 0.23,
+   "answers_cut": 6
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "bm25_retrieval_count": 8,
+   "distractor_count": 3,
+   "f1_cut": 0.364,
+   "em_cut": 0.26,
+   "f1_upstream": 0.361,
+   "em_upstream": 0.26,
+   "answers_cut": 5
+  }
+ ],
+ "complete": true,
+ "best_primary": {
+  "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__4___distractor_count__2",
+  "bm25_retrieval_count": 4,
+  "distractor_count": 2,
+  "f1_cut": 0.418,
+  "em_cut": 0.32,
+  "f1_upstream": 0.413,
+  "em_upstream": 0.31,
+  "answers_cut": 4
+ },
+ "best_upstream": {
+  "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__4___distractor_count__2",
+  "bm25_retrieval_count": 4,
+  "distractor_count": 2,
+  "f1_cut": 0.418,
+  "em_cut": 0.32,
+  "f1_upstream": 0.413,
+  "em_upstream": 0.31,
+  "answers_cut": 4
+ },
+ "changed_answers": [
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__2___distractor_count__1",
+   "qid": "3hop1__809774_144910_26427",
+   "before": "Goldfinger's author was born in London. The concert venue in London is KCOM Stadium. The famous football stadium that shares its first name with KCOM Stadium is KCOM Stadium is not the one, but the stadium that shares its first name with KCOM Stadium is Nissan Stadium is not the one, but the stadium that shares its first name with KCOM Stadium is Nissan Stadium is not the one, but the stadium that shares its first name with KCOM Stadium is Nissan Stadium is not the one, but the stadium that shares its first name with KCOM Stadium is Nissan Stadium is not the one, but the stadium that shares its first name with KCOM Stadium is Nissan Stadium is not the one, but the stadium that shares its first name with KCOM Stadium is Nissan Stadium is not the one, but the stadium that shares its first name with KCOM Stadium is Nissan Stadium is not the one, but the stadium that shares its first name with KCOM Stadium is Nissan Stadium is not the one, but the stadium that shares its first name with KCOM Stadium is Nissan Stadium is not the one, but the stadium that shares its first name with KCOM Stadium is Nissan Stadium is not the one, but the stadium that shares its first name with KCOM Stadium is Nissan Stadium is not the one, but the stadium that shares its first name with KCOM Stadium is Nissan Stadium is not the one, but the stadium that shares its first name with KCOM Stadium is Nissan Stadium is not the one",
+   "after": "Goldfinger's author was born in London"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__2___distractor_count__1",
+   "qid": "2hop__520476_677577",
+   "before": "\\u0110\\u1eafk L\\u1eafk",
+   "after": "Đắk Lắk"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__2___distractor_count__1",
+   "qid": "2hop__813488_32631",
+   "before": "There is no information about the operator of German submarine U-39. However, the operator of German submarine U-973 was the Kriegsmarine. Hermann G\\u00f6ring was a high-ranking officer in the Kriegsmarine. The Kriegsmarine was the German Navy. The operator of German submarine U-750 was the Kriegsmarine. The operator of German submarine U-859 was the Kriegsmarine. The operator of German submarine U-973 was the Kriegsmarine. The operator of German submarine U-859 was the Kriegsmarine. The operator of German submarine U-859 was the Kriegsmarine. The operator of German submarine U-859 was the Kriegsmarine. The operator of German submarine U-859 was the Kriegsmarine. The operator of German submarine U-859 was the Kriegsmarine. The operator of German submarine U-859 was the Kriegsmarine. The operator of German submarine U-859 was the Kriegsmarine. The operator of German submarine U-859 was the Kriegsmarine. The operator of German submarine U-859 was the Kriegsmarine. The operator of German submarine U-859 was the Kriegsmarine. The operator of German submarine U-859 was the Kriegsmarine. The operator of German submarine U-859 was the Kriegsmarine. The operator of German submarine U-859 was the Kriegsmarine. The operator of",
+   "after": "There is no information about the operator of German submarine U-39"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__2___distractor_count__2",
+   "qid": "2hop__253479_135045",
+   "before": "The performer of Off & On is not mentioned in the text. However, the text does mention the performer of Mothering Sunday. The performer of Mothering Sunday is not mentioned in the text. However, the text does mention the performer of Mothering Sunday. The performer of Mothering Sunday is not mentioned in the text. However, the text does mention the performer of Mothering Sunday. The performer of Mothering Sunday is not mentioned in the text. However, the text does mention the performer of Mothering Sunday. The performer of Mothering Sunday is not mentioned in the text. However, the text does mention the performer of Mothering Sunday. The performer of Mothering Sunday is not mentioned in the text. However, the text does mention the performer of Mothering Sunday. The performer of Mothering Sunday is not mentioned in the text. However, the text does mention the performer of Mothering Sunday. The performer of Mothering Sunday is not mentioned in the text. However, the text does mention the performer of Mothering Sunday. The performer of Mothering Sunday is not mentioned in the text. However, the text does mention the performer of Mothering Sunday. The performer of Mothering Sunday is not mentioned in the text. However, the text does mention the performer of Mothering Sunday. The performer of Mothering Sunday is not mentioned in the text. However, the text does mention the performer of Mothering Sunday. The performer of Mothering Sunday is not mentioned in the text. However",
+   "after": "The performer of Off & On is not mentioned in the text"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__2___distractor_count__2",
+   "qid": "3hop1__51280_6975_58531",
+   "before": "Samuel Adams and Dr. Joseph Warren, in response to the Gasp\\u00e9e Affair and the British decision to have the salaries of the royal governor and judges be paid by the Crown rather than the colonial assembly",
+   "after": "Samuel Adams and Dr. Joseph Warren, in response to the Gaspée Affair and the British decision to have the salaries of the royal governor and judges be paid by the Crown rather than the colonial assembly"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__2___distractor_count__2",
+   "qid": "2hop__520476_677577",
+   "before": "\\u0110\\u1eafk L\\u1eafk",
+   "after": "Đắk Lắk"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__2___distractor_count__3",
+   "qid": "3hop1__51280_6975_58531",
+   "before": "Samuel Adams and Dr. Joseph Warren, in response to the Gasp\\u00e9e Affair and the British decision to have the salaries of the royal governor and judges be paid by the Crown rather than the colonial assembly",
+   "after": "Samuel Adams and Dr. Joseph Warren, in response to the Gaspée Affair and the British decision to have the salaries of the royal governor and judges be paid by the Crown rather than the colonial assembly"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__2___distractor_count__3",
+   "qid": "2hop__520476_677577",
+   "before": "\\u0110\\u1eafk L\\u1eafk",
+   "after": "Đắk Lắk"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__2___distractor_count__3",
+   "qid": "2hop__412189_134827",
+   "before": "Alberta Gay (n\\u00e9e Cooper)",
+   "after": "Alberta Gay (née Cooper)"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__4___distractor_count__1",
+   "qid": "2hop__814448_61463",
+   "before": "Carlos Alomar and John Lennon. (Note: The song \\\"Bring on Lucie\\\" is not mentioned in the text, so the question is not answerable based on the text.)",
+   "after": "Carlos Alomar and John Lennon"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__4___distractor_count__1",
+   "qid": "2hop__708577_565667",
+   "before": "Kassel-Wilhelmsh\\u00f6he",
+   "after": "Kassel-Wilhelmshöhe"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__4___distractor_count__2",
+   "qid": "3hop1__725408_101762_159433",
+   "before": "The founder of Redpath Sugar was John Redpath. John Redpath was from Scotland. The year of the eruption in Scotland was not mentioned in the text. However, the text does mention the 1980 eruption of Mount St. Helens. The 1980 eruption of Mount St. Helens was in the United States. The year of the eruption in the United States was 1980. The year of the eruption in Scotland was not mentioned in the text. However, the text does mention the 1707-1708 eruption of Mount Fuji. The 1707-1708 eruption of Mount Fuji was in Japan. The year of the eruption in Japan was 1707-1708. The year of the eruption in Scotland was not mentioned in the text. However, the text does mention the 781 eruption of Mount Fuji. The 781 eruption of Mount Fuji was in Japan. The year of the eruption in Japan was 781. The year of the eruption in Scotland was not mentioned in the text. However, the text does mention the 1083 eruption of Mount Fuji. The 1083 eruption of Mount Fuji was in Japan. The year of the eruption in Japan was 1083. The year of the eruption in Scotland was not mentioned in the text. However, the text does mention the 1511 eruption of Mount Fuji. The 1511 eruption of Mount Fuji was in Japan. The year of the eruption in Japan was 1511. The",
+   "after": "The founder of Redpath Sugar was John Redpath"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__4___distractor_count__2",
+   "qid": "2hop__48210_35301",
+   "before": "2.5 Gbbl. (Gbbl stands for billion barrels)",
+   "after": "2.5 Gbbl"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__4___distractor_count__2",
+   "qid": "2hop__361766_86794",
+   "before": "Iv\\u00e1n Duque",
+   "after": "Iván Duque"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__4___distractor_count__2",
+   "qid": "2hop__813488_32631",
+   "before": "German submarine U-39 was a Type VIIB U-boat of Nazi Germany's \\\"Kriegsmarine\\\" built for service in the Battle of the Atlantic. The commander of U-39 was \\\"Kapit\\u00e4nleutnant\\\" Otto Kretschmer. Hermann G\\u00f6ring was the commander-in-chief of the Luftwaffe. The Luftwaffe was the air force of Nazi Germany. The Luftwaffe was not the navy of Nazi Germany. The operator of German submarine U-39 was the Kriegsmarine. The Kriegsmarine was the navy of Nazi Germany. The Kriegsmarine was not the air force of Nazi Germany. The Luftwaffe was the air force of Nazi Germany. The Luftwaffe was not the navy of Nazi Germany. The operator of German submarine U-39 was the Kriegsmarine. The Kriegsmarine was the navy of Nazi Germany. The Luftwaffe was the air force of Nazi Germany. The Luftwaffe was not the navy of Nazi Germany. The operator of German submarine U-39 was the Kriegsmarine. The Kriegsmarine was the navy of Nazi Germany. The Luftwaffe was the air force of Nazi Germany. The Luftwaffe was not the navy of Nazi Germany. The operator of German submarine U-39 was the Kriegsmarine. The Kriegsmarine was the navy of Nazi Germany. The Luftwaffe was the air force of Nazi Germany",
+   "after": "German submarine U-39 was a Type VIIB U-boat of Nazi Germany's \\\"Kriegsmarine\\\" built for service in the Battle of the Atlantic"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1",
+   "qid": "3hop1__725408_101762_159433",
+   "before": "The founder of Redpath Sugar was John Redpath. John Redpath was born in Scotland. The year of the devastation volcanic eruption in Scotland is not mentioned in the text. However, the text does mention the year of a devastation volcanic eruption in the United States. The year of the devastation volcanic eruption in the United States is 1980. The country where the founder of Redpath Sugar lived is Scotland. The year of the devastation volcanic eruption in Scotland is not mentioned in the text. However, the text does mention the year of a devastation volcanic eruption in the United States. The year of the devastation volcanic eruption in the United States is 1980. The country where the founder of Redpath Sugar lived is Scotland. The year of the devastation volcanic eruption in Scotland is not mentioned in the text. However, the text does mention the year of a devastation volcanic eruption in the United States. The year of the devastation volcanic eruption in the United States is 1980. The country where the founder of Redpath Sugar lived is Scotland. The year of the devastation volcanic eruption in Scotland is not mentioned in the text. However, the text does mention the year of a devastation volcanic eruption in the United States. The year of the devastation volcanic eruption in the United States is 1980. The country where the founder of Redpath Sugar lived is Scotland. The year of the devastation volcanic eruption in Scotland is not mentioned in the text. However, the text does mention the year of a devastation volcanic eruption",
+   "after": "The founder of Redpath Sugar was John Redpath"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1",
+   "qid": "2hop__361766_86794",
+   "before": "Enrique Pe\\u00f1a Nieto",
+   "after": "Enrique Peña Nieto"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__2",
+   "qid": "3hop1__725408_101762_159433",
+   "before": "The founder of Redpath Sugar was John Redpath. John Redpath was born in Scotland. The year of the devastation volcanic eruption in Scotland was not found. However, the year of the devastation volcanic eruption in the United States was found. The year of the devastation volcanic eruption in the United States was 1980. The country where the founder of Redpath Sugar lived is Canada. The year of the devastation volcanic eruption in Canada was not found. However, the year of the devastation volcanic eruption in the United States was found. The year of the devastation volcanic eruption in the United States was 1980. The year of the devastation volcanic eruption in the United States was 1980. The year of the devastation volcanic eruption in the United States was 1980. The year of the devastation volcanic eruption in the United States was 1980. The year of the devastation volcanic eruption in the United States was 1980. The year of the devastation volcanic eruption in the United States was 1980. The year of the devastation volcanic eruption in the United States was 1980. The year of the devastation volcanic eruption in the United States was 1980. The year of the devastation volcanic eruption in the United States was 1980. The year of the devastation volcanic eruption in the United States was 1980. The year of the devastation volcanic eruption in the United States was 1980. The year of the devastation volcanic eruption in the United States was 1980. The year",
+   "after": "The founder of Redpath Sugar was John Redpath"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__2",
+   "qid": "2hop__253479_135045",
+   "before": "Dave Koz's mother is not mentioned in the text. However, the performer of Off the Beaten Path is Dave Koz. The mother of the performer of Off the Beaten Path is not mentioned in the text. The performer of Off",
+   "after": "Dave Koz's mother is not mentioned in the text"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__2",
+   "qid": "2hop__361766_86794",
+   "before": "Andr\\u00e9s Manuel L\\u00f3pez Obrador",
+   "after": "Andrés Manuel López Obrador"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__3",
+   "qid": "2hop__361766_86794",
+   "before": "Andr\\u00e9s Manuel L\\u00f3pez Obrador",
+   "after": "Andrés Manuel López Obrador"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__3",
+   "qid": "2hop__269544_37260",
+   "before": "787\\u2013797",
+   "after": "787–797"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__3",
+   "qid": "4hop1__603090_818753_783943_21625",
+   "before": "Breakin' It Up's performer was born in Dublin, Ireland. The first Civic chartered company in Ireland is the First Bank of the United States. However, the First Bank of the United States is in the United States. The first Civic chartered company in Ireland is actually the First National Bank of Mankato. However, the First National Bank of Mankato is in the United States. The first Civic chartered company in Ireland is actually the First National State Bank Building. However, the First National State Bank Building is in the United States. The first Civic chartered company in Ireland is actually the First National Bank of Mankato. However, the First National Bank of Mankato is in the United States. The first Civic chartered company in Ireland is actually the First National State Bank Building. However, the First National State Bank Building is in the United States. The first Civic chartered company in Ireland is actually the First National Bank of Mankato. However, the First National Bank of Mankato is in the United States. The first Civic chartered company in Ireland is actually the First National State Bank Building. However, the First National State Bank Building is in the United States. The first Civic chartered company in Ireland is actually the First National Bank of Mankato. However, the First National Bank of Mankato is in the United States. The first Civic chartered company in Ireland is actually the First National State Bank Building. However, the First",
+   "after": "Breakin' It Up's performer was born in Dublin, Ireland"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__1",
+   "qid": "3hop1__105384_42691_217606",
+   "before": "\\u00d8resund",
+   "after": "Øresund"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__1",
+   "qid": "3hop1__548927_857232_70752",
+   "before": "Ulf Holm is a member of the Swedish Green Party. The main international airport in Sweden is Stockholm Arlanda Airport. However, the question asks for the main international airport where the political party of Ulf Holm is based. The Swedish Green Party is based in Stockholm. The main international airport in Stockholm is Stockholm Arlanda Airport. However, the question asks for the main international airport where the political party of Ulf Holm is based. The Swedish Green Party is based in Stockholm. The main international airport in Stockholm is Stockholm Arlanda Airport. However, the question asks for the main international airport where the political party of Ulf Holm is based. The Swedish Green Party is based in Stockholm. The main international airport in Stockholm is Stockholm Arlanda Airport. However, the question asks for the main international airport where the political party of Ulf Holm is based. The Swedish Green Party is based in Stockholm. The main international airport in Stockholm is Stockholm Arlanda Airport. However, the question asks for the main international airport where the political party of Ulf Holm is based. The Swedish Green Party is based in Stockholm. The main international airport in Stockholm is Stockholm Arlanda Airport. However, the question asks for the main international airport where the political party of Ulf Holm is based. The Swedish Green Party is based in Stockholm. The main international airport in Stockholm is Stockholm Arlanda Airport. However, the question asks for the main international airport where the political party of Ulf",
+   "after": "Ulf Holm is a member of the Swedish Green Party"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__1",
+   "qid": "2hop__68650_54580",
+   "before": "The movie Wanted is not mentioned in the text. However, the movie Johnny, You're Wanted is mentioned. The city where the textile mill is located in the movie Johnny, You're Wanted is not mentioned in the text. However, the movie Johnny, You're Wanted is a British movie. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is not mentioned in the text. However, the city where the astronomical clock is located is Prague. The city where the astronomical clock is located is not mentioned in the text. However, the city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is Prague. The city where the astronomical clock is located is",
+   "after": "The movie Wanted is not mentioned in the text"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__1",
+   "qid": "2hop__131067_432112",
+   "before": "not in the same county as Tunica Municipal Airport. (Note: There is another Waterford in Mississippi, but it is not the same as the one in Virginia)",
+   "after": "not in the same county as Tunica Municipal Airport"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__2",
+   "qid": "4hop1__31753_52584_71250_135051",
+   "before": "The winner of a border war with Libya in the 1st century BC is Armenia. The person under whom Armenia reached its greatest extent is Tigranes the Great. Tigranes the Great was the son of Tigranes I and the grandson of Orontes III. Tigranes I was the son of Orontes III and the grandson of Zariadris. Orontes III was the son of Zariadris and the grandson of Orontes II. Orontes II was the son of Zariadris and the grandson of Orontes I. Orontes I was the son of Zariadris and the grandson of Orontes II. Orontes II was the son of Zariadris and the grandson of Orontes I. Orontes I was the son of Zariadris and the grandson of Orontes II. Orontes II was the son of Zariadris and the grandson of Orontes I. Orontes I was the son of Zariadris and the grandson of Orontes II. Orontes II was the son of Zariadris and the grandson of Orontes I. Orontes I was the son of Zariadris and the grandson of Orontes II. Orontes II was the son of Zariadris and the grandson of Orontes I. Orontes I was the son of Zariadris and",
+   "after": "The winner of a border war with Libya in the 1st century BC is Armenia"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__2",
+   "qid": "2hop__361766_86794",
+   "before": "Monterrey is located in Mexico. The new president of Mexico was elected in 2018. The new president of Mexico is Cyril Ramaphosa. No, the new president of Mexico is not Cyril Ramaphosa. The new president of Mexico is actually: no, the new president of Mexico is actually not Cyril Ramaphosa. The new president of Mexico is actually: no, the new president of Mexico is actually not Cyril Ramaphosa. The new president of Mexico is actually: no, the new president of Mexico is actually not Cyril Ramaphosa. The new president of Mexico is actually: no, the new president of Mexico is actually not Cyril Ramaphosa. The new president of Mexico is actually: no, the new president of Mexico is actually not Cyril Ramaphosa. The new president of Mexico is actually: no, the new president of Mexico is actually not Cyril Ramaphosa. The new president of Mexico is actually: no, the new president of Mexico is actually not Cyril Ramaphosa. The new president of Mexico is actually: no, the new president of Mexico is actually not Cyril Ramaphosa. The new president of Mexico is actually: no, the new president of Mexico is actually not Cyril Ramaphosa. The new president of Mexico is actually: no, the new president of Mexico is actually not Cyril Ramaphosa. The new president of Mexico is actually: no, the new president of Mexico is actually not Cyril Ramaphosa. The new president",
+   "after": "Monterrey is located in Mexico"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__2",
+   "qid": "3hop1__548927_857232_70752",
+   "before": "The country where the party is based is South Korea. The main international",
+   "after": "The country where the party is based is South Korea"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__2",
+   "qid": "3hop1__809774_144910_26427",
+   "before": "Goldfinger's author was born in London. The concert venue in London that shares its first name with a famous football stadium is the Azteca Stadium is not in London, but the Azteca Stadium is not the only famous football stadium that shares its first name with a famous concert venue. The famous concert venue in London that shares its first name with a famous football stadium is the Azteca Stadium is not in London, but the famous concert venue in London that shares its first name with a famous football stadium is the Wembley Stadium is not in London, but the famous concert venue in London that shares its first name with a famous football stadium is the Wembley Stadium is not in London, but the famous concert venue in London that shares its first name with a famous football stadium is the Wembley Stadium is not in London, but the famous concert venue in London that shares its first name with a famous football stadium is the Wembley Stadium is not in London, but the famous concert venue in London that shares its first name with a famous football stadium is the Wembley Stadium is not in London, but the famous concert venue in London that shares its first name with a famous football stadium is the Wembley Stadium is not in London, but the famous concert venue in London that shares its first name with a famous football stadium is the Wembley Stadium is not in London, but the famous concert venue in London that shares its first name with a famous football stadium is",
+   "after": "Goldfinger's author was born in London"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__2",
+   "qid": "2hop__28974_59154",
+   "before": "The European Union uses the terms racial and ethnic origin interchangeably. The European Union was established in 1992. The date of the beginning of the European Union is not the date of the beginning of the European Union as we know it today. The European Union was established in 1950 as the European Convention on Human Rights. The European Union as we know it today was established in 1992. The European Union was established in 1950 as the European Convention on Human Rights. The European Union as we know it today was established in 1992. The European Union was established in 1950 as the European Convention on Human Rights. The European Union as we know it today was established in 1992. The European Union was established in 1950 as the European Convention on Human Rights. The European Union as we know it today was established in 1992. The European Union was established in 1950 as the European Convention on Human Rights. The European Union as we know it today was established in 1992. The European Union was established in 1950 as the European Convention on Human Rights. The European Union as we know it today was established in 1992. The European Union was established in 1950 as the European Convention on Human Rights. The European Union as we know it today was established in 1992. The European Union was established in 1950 as the European Convention on Human Rights. The European Union as we know it today was established",
+   "after": "The European Union uses the terms racial and ethnic origin interchangeably"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__2",
+   "qid": "2hop__522837_513189",
+   "before": "CBS. (Note: The question is asking for the original broadcaster of the NHL, not the network that first showed Your Witness.)",
+   "after": "CBS"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "qid": "2hop__361766_86794",
+   "before": "Enrique Pe\\u00f1a Nieto",
+   "after": "Enrique Peña Nieto"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "qid": "2hop__80355_63489",
+   "before": "actually \\\"Change Me\\\", which is a song by Justin Bieber. However, according to the text, \\\"Change Me\\\"",
+   "after": "actually \\\"Change Me\\\", which is a song by Justin Bieber"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "qid": "3hop1__809774_144910_26427",
+   "before": "Goldfinger's author was born in London. The concert venue in London is the O2 Arena. The famous football stadium that shares its first name with the O2 Arena is the O2 Arena is not the stadium, but the stadium that shares its first name is the O2 Arena is not the stadium, but the stadium that shares its first name is the O2 Arena is not the stadium, but the stadium that shares its first name is the O2 Arena is not the stadium, but the stadium that shares its first name is the O2 Arena is not the stadium, but the stadium that shares its first name is the O2 Arena is not the stadium, but the stadium that shares its first name is the O2 Arena is not the stadium, but the stadium that shares its first name is the O2 Arena is not the stadium, but the stadium that shares its first name is the O2 Arena is not the stadium, but the stadium that shares its first name is the O2 Arena is not the stadium, but the stadium that shares its first name is the O2 Arena is not the stadium, but the stadium that shares its first name is the O2 Arena is not the stadium, but the stadium that shares its first name is the O2 Arena is not the stadium, but the stadium that shares its first name is the O2 Arena is not the stadium, but the stadium that shares its first name is the O2 Arena is not the stadium, but the stadium that",
+   "after": "Goldfinger's author was born in London"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "qid": "2hop__520476_677577",
+   "before": "Victoria County. However, the text also mentions the county of Victoria. Victoria County shares a border",
+   "after": "Victoria County"
+  },
+  {
+   "config": "ircot_qa_llama_musique____prompt_set_1___bm25_retrieval_count__8___distractor_count__3",
+   "qid": "3hop1__86120_52205_55099",
+   "before": "The person who presided over the governing body that changed the date of day of the dead when the declaration of independence was signed is John Hancock. Sons of Liberty is a 2003 film. The film is about the American Revolution. The film is based on the book \\\"Liberty's Kids\\\" by Michael J. Rosen. The film is about the Sons of Liberty, a group of patriots who were instrumental in the American Revolution. The film is about the Sons of Liberty, a group of patriots who were instrumental in the American Revolution. The film is about the Sons of Liberty, a group of patriots who were instrumental in the American Revolution. The film is about the Sons of Liberty, a group of patriots who were instrumental in the American Revolution. The film is about the Sons of Liberty, a group of patriots who were instrumental in the American Revolution. The film is about the Sons of Liberty, a group of patriots who were instrumental in the American Revolution. The film is about the Sons of Liberty, a group of patriots who were instrumental in the American Revolution. The film is about the Sons of Liberty, a group of patriots who were instrumental in the American Revolution. The film is about the Sons of Liberty, a group of patriots who were instrumental in the American Revolution. The film is about the Sons of Liberty, a group of patriots who were instrumental in the American Revolution. The film is about the Sons of Liberty, a group of patriots",
+   "after": "The person who presided over the governing body that changed the date of day of the dead when the declaration of independence was signed is John Hancock"
+  }
+ ]
+}

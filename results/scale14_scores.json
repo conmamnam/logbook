@@ -1,0 +1,196 @@
+{
+ "note": "written by analysis/score_scale14.py; do not edit by hand",
+ "cells": {
+  "qwen": {
+   "gate": {
+    "branch_em": [
+     0.298,
+     0.212
+    ],
+    "full_em": [
+     0.324,
+     0.288
+    ],
+    "branch_vs_logbook": {
+     "diff": -8.6,
+     "lo": -11.200000000000001,
+     "hi": -6.2,
+     "better": 2,
+     "worse": 45,
+     "mcnemar_p": 1.6044054973463062e-11,
+     "verdict": "worse"
+    },
+    "full_vs_logbook": {
+     "diff": -3.5999999999999996,
+     "lo": -5.800000000000001,
+     "hi": -1.6,
+     "better": 5,
+     "worse": 23,
+     "mcnemar_p": 0.0009122341871261597,
+     "verdict": "worse"
+    },
+    "withheld": [
+     62,
+     279
+    ],
+    "tokens": [
+     17168.754,
+     19625.15
+    ]
+   },
+   "nostatus": {
+    "branch_em": [
+     0.298,
+     0.284
+    ],
+    "full_em": [
+     0.324,
+     0.306
+    ],
+    "branch_vs_logbook": {
+     "diff": -1.4000000000000001,
+     "lo": -4.2,
+     "hi": 1.4000000000000001,
+     "better": 21,
+     "worse": 28,
+     "mcnemar_p": 0.3916029105474905,
+     "verdict": "comparable"
+    },
+    "full_vs_logbook": {
+     "diff": -1.7999999999999998,
+     "lo": -4.3999999999999995,
+     "hi": 0.8,
+     "better": 16,
+     "worse": 25,
+     "mcnemar_p": 0.21102359760880063,
+     "verdict": "comparable"
+    },
+    "withheld": [
+     62,
+     69
+    ],
+    "tokens": [
+     17168.754,
+     16064.94
+    ]
+   }
+  },
+  "qwen14": {
+   "gate": {
+    "branch_em": [
+     0.358,
+     0.238
+    ],
+    "full_em": [
+     0.368,
+     0.332
+    ],
+    "branch_vs_logbook": {
+     "diff": -12.0,
+     "lo": -15.0,
+     "hi": -9.0,
+     "better": 4,
+     "worse": 64,
+     "mcnemar_p": 5.873990530091966e-15,
+     "verdict": "worse"
+    },
+    "full_vs_logbook": {
+     "diff": -3.5999999999999996,
+     "lo": -6.0,
+     "hi": -1.4000000000000001,
+     "better": 9,
+     "worse": 27,
+     "mcnemar_p": 0.00393317302223295,
+     "verdict": "worse"
+    },
+    "withheld": [
+     52,
+     261
+    ],
+    "tokens": [
+     16863.306,
+     18720.23
+    ],
+    "cpu_path": [
+     33,
+     11.0
+    ]
+   },
+   "nostatus": {
+    "branch_em": [
+     0.358,
+     0.35
+    ],
+    "full_em": [
+     0.368,
+     0.358
+    ],
+    "branch_vs_logbook": {
+     "diff": -0.8,
+     "lo": -3.4000000000000004,
+     "hi": 1.7999999999999998,
+     "better": 20,
+     "worse": 24,
+     "mcnemar_p": 0.651587827208914,
+     "verdict": "comparable"
+    },
+    "full_vs_logbook": {
+     "diff": -1.0,
+     "lo": -3.4000000000000004,
+     "hi": 1.4000000000000001,
+     "better": 17,
+     "worse": 22,
+     "mcnemar_p": 0.5223973804968409,
+     "verdict": "comparable"
+    },
+    "withheld": [
+     52,
+     54
+    ],
+    "tokens": [
+     16863.306,
+     16328.952
+    ],
+    "cpu_path": [
+     22,
+     7.0
+    ]
+   }
+  }
+ },
+ "ircot14": {
+  "em": {
+   "v9": 0.368,
+   "ircot": 0.23
+  },
+  "f1": {
+   "v9": 0.48207060031062804,
+   "ircot": 0.32579098472327495
+  },
+  "v9_minus_ircot": {
+   "diff": 13.8,
+   "lo": 9.6,
+   "hi": 18.0,
+   "better": 100,
+   "worse": 31,
+   "mcnemar_p": 1.16122748330721e-09,
+   "verdict": "better"
+  },
+  "cost": {
+   "v9": {
+    "prompt_tokens_mean": 16863.306,
+    "prompt_tokens_p90": 26024,
+    "llm_calls_mean": 6.07,
+    "llm_s": 39.982366225774,
+    "wall_s": 51.0590071377987
+   },
+   "ircot": {
+    "prompt_tokens_mean": 43095.89,
+    "llm_calls_mean": 5.792,
+    "llm_s": 66.803816762958
+   }
+  },
+  "token_ratio": 0.39129731396659867
+ },
+ "logbook14_cpu_path": 23
+}

@@ -1,0 +1,428 @@
+{
+ "note": "written by analysis/replay_amendment6.py; offline replay, descriptive, post-lock; do not edit by hand",
+ "identity": {
+  "llama_musique_logbook": {
+   "same": 500
+  },
+  "llama_musique_hidden_status": {
+   "same": 500
+  },
+  "llama_2wiki_logbook": {
+   "same": 500
+  },
+  "llama_2wiki_hidden_status": {
+   "same": 500
+  },
+  "qwen_musique_logbook": {
+   "same": 500
+  },
+  "qwen_musique_hidden_status": {
+   "same": 500
+  },
+  "qwen_2wiki_logbook": {
+   "same": 500
+  },
+  "qwen_2wiki_hidden_status": {
+   "same": 500
+  }
+ },
+ "ablations": {
+  "traceability_off": {
+   "llama_musique": {
+    "status": {
+     "changed": 9,
+     "same": 479,
+     "undetermined:arbiter": 6,
+     "undetermined:llm": 6
+    },
+    "full": {
+     "em_logbook": 31.2,
+     "em_ablation": 30.6,
+     "delta": -0.6,
+     "ci": [
+      -1.4000000000000001,
+      0.0
+     ],
+     "b_w": [
+      0,
+      3
+     ],
+     "p_mcnemar": 0.25,
+     "delta_if_undetermined_all_right": 1.0,
+     "delta_if_undetermined_all_wrong": -1.4,
+     "p_holm": 1.0
+    },
+    "chain": {
+     "em_logbook": 28.2,
+     "em_ablation": 27.8,
+     "delta": -0.4,
+     "ci": [
+      -1.0,
+      0.0
+     ],
+     "b_w": [
+      0,
+      2
+     ],
+     "p_mcnemar": 0.5,
+     "delta_if_undetermined_all_right": 1.6,
+     "delta_if_undetermined_all_wrong": -0.8,
+     "p_holm": 1.0
+    },
+    "prompt_tokens_mean_determined": {
+     "logbook": 16337.82581967213,
+     "ablation": 15906.79918032787
+    }
+   },
+   "llama_2wiki": {
+    "status": {
+     "changed": 11,
+     "same": 484,
+     "undetermined:arbiter": 3,
+     "undetermined:llm": 2
+    },
+    "full": {
+     "em_logbook": 68.4,
+     "em_ablation": 68.8,
+     "delta": 0.4,
+     "ci": [
+      0.0,
+      1.0
+     ],
+     "b_w": [
+      2,
+      0
+     ],
+     "p_mcnemar": 0.5,
+     "delta_if_undetermined_all_right": 1.4,
+     "delta_if_undetermined_all_wrong": 0.4,
+     "p_holm": 1.0
+    },
+    "chain": {
+     "em_logbook": 66.2,
+     "em_ablation": 67.0,
+     "delta": 0.8,
+     "ci": [
+      0.2,
+      1.6
+     ],
+     "b_w": [
+      4,
+      0
+     ],
+     "p_mcnemar": 0.125,
+     "delta_if_undetermined_all_right": 1.8,
+     "delta_if_undetermined_all_wrong": 0.8,
+     "p_holm": 0.5
+    },
+    "prompt_tokens_mean_determined": {
+     "logbook": 12804.30101010101,
+     "ablation": 12488.282828282829
+    }
+   },
+   "qwen_musique": {
+    "status": {
+     "changed": 3,
+     "same": 488,
+     "undetermined:arbiter": 3,
+     "undetermined:llm": 6
+    },
+    "full": {
+     "em_logbook": 32.4,
+     "em_ablation": 32.4,
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "b_w": [
+      0,
+      0
+     ],
+     "p_mcnemar": 1.0,
+     "delta_if_undetermined_all_right": 1.4,
+     "delta_if_undetermined_all_wrong": -0.4,
+     "p_holm": 1.0
+    },
+    "chain": {
+     "em_logbook": 29.8,
+     "em_ablation": 29.8,
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "b_w": [
+      0,
+      0
+     ],
+     "p_mcnemar": 1.0,
+     "delta_if_undetermined_all_right": 1.6,
+     "delta_if_undetermined_all_wrong": -0.2,
+     "p_holm": 1.0
+    },
+    "prompt_tokens_mean_determined": {
+     "logbook": 17033.894093686355,
+     "ablation": 16877.786150712833
+    }
+   },
+   "qwen_2wiki": {
+    "status": {
+     "changed": 3,
+     "same": 496,
+     "undetermined:llm": 1
+    },
+    "full": {
+     "em_logbook": 62.0,
+     "em_ablation": 62.0,
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "b_w": [
+      0,
+      0
+     ],
+     "p_mcnemar": 1.0,
+     "delta_if_undetermined_all_right": 0.2,
+     "delta_if_undetermined_all_wrong": 0.0,
+     "p_holm": 1.0
+    },
+    "chain": {
+     "em_logbook": 62.6,
+     "em_ablation": 63.0,
+     "delta": 0.4,
+     "ci": [
+      0.0,
+      1.0
+     ],
+     "b_w": [
+      2,
+      0
+     ],
+     "p_mcnemar": 0.5,
+     "delta_if_undetermined_all_right": 0.6,
+     "delta_if_undetermined_all_wrong": 0.4,
+     "p_holm": 1.0
+    },
+    "prompt_tokens_mean_determined": {
+     "logbook": 14010.204408817635,
+     "ablation": 13910.316633266533
+    }
+   }
+  },
+  "no_verifier": {
+   "llama_musique": {
+    "status": {
+     "changed": 48,
+     "same": 420,
+     "undetermined:arbiter": 31,
+     "undetermined:llm": 1
+    },
+    "full": {
+     "em_logbook": 31.2,
+     "em_ablation": 31.8,
+     "delta": 0.6,
+     "ci": [
+      -2.0,
+      3.2
+     ],
+     "b_w": [
+      23,
+      20
+     ],
+     "p_mcnemar": 0.7607916425613439,
+     "delta_if_undetermined_all_right": 6.6,
+     "delta_if_undetermined_all_wrong": 0.2,
+     "p_holm": 1.0
+    },
+    "chain": {
+     "em_logbook": 28.2,
+     "em_ablation": 28.8,
+     "delta": 0.6,
+     "ci": [
+      -2.1999999999999997,
+      3.4000000000000004
+     ],
+     "b_w": [
+      27,
+      24
+     ],
+     "p_mcnemar": 0.7797679305530743,
+     "delta_if_undetermined_all_right": 7.0,
+     "delta_if_undetermined_all_wrong": 0.6,
+     "p_holm": 1.0
+    },
+    "prompt_tokens_mean_determined": {
+     "logbook": 16157.628205128205,
+     "ablation": 14414.395299145299
+    },
+    "full_vs_hidden_status": {
+     "delta": 0.2,
+     "ci": [
+      -0.8,
+      1.2
+     ]
+    }
+   },
+   "llama_2wiki": {
+    "status": {
+     "changed": 22,
+     "same": 471,
+     "undetermined:arbiter": 7
+    },
+    "full": {
+     "em_logbook": 68.4,
+     "em_ablation": 66.6,
+     "delta": -1.8,
+     "ci": [
+      -3.8,
+      0.2
+     ],
+     "b_w": [
+      10,
+      19
+     ],
+     "p_mcnemar": 0.13604594767093658,
+     "delta_if_undetermined_all_right": -0.8,
+     "delta_if_undetermined_all_wrong": -2.2,
+     "p_holm": 0.5441837906837463
+    },
+    "chain": {
+     "em_logbook": 66.2,
+     "em_ablation": 65.4,
+     "delta": -0.8,
+     "ci": [
+      -3.2,
+      1.7999999999999998
+     ],
+     "b_w": [
+      19,
+      23
+     ],
+     "p_mcnemar": 0.6439689563703723,
+     "delta_if_undetermined_all_right": 0.6,
+     "delta_if_undetermined_all_wrong": -0.8,
+     "p_holm": 1.0
+    },
+    "prompt_tokens_mean_determined": {
+     "logbook": 12781.874239350913,
+     "ablation": 12065.050709939149
+    },
+    "full_vs_hidden_status": {
+     "delta": -0.4,
+     "ci": [
+      -1.0,
+      0.0
+     ]
+    }
+   },
+   "qwen_musique": {
+    "status": {
+     "changed": 46,
+     "same": 427,
+     "undetermined:arbiter": 22,
+     "undetermined:llm": 5
+    },
+    "full": {
+     "em_logbook": 32.4,
+     "em_ablation": 31.4,
+     "delta": -1.0,
+     "ci": [
+      -3.5999999999999996,
+      1.6
+     ],
+     "b_w": [
+      20,
+      25
+     ],
+     "p_mcnemar": 0.5514843298025198,
+     "delta_if_undetermined_all_right": 3.6,
+     "delta_if_undetermined_all_wrong": -1.8,
+     "p_holm": 1.0
+    },
+    "chain": {
+     "em_logbook": 29.8,
+     "em_ablation": 30.6,
+     "delta": 0.8,
+     "ci": [
+      -2.1999999999999997,
+      3.8
+     ],
+     "b_w": [
+      30,
+      26
+     ],
+     "p_mcnemar": 0.6888797607233396,
+     "delta_if_undetermined_all_right": 6.0,
+     "delta_if_undetermined_all_wrong": 0.6,
+     "p_holm": 1.0
+    },
+    "prompt_tokens_mean_determined": {
+     "logbook": 16895.845665961944,
+     "ablation": 15024.816067653277
+    },
+    "full_vs_hidden_status": {
+     "delta": 0.8,
+     "ci": [
+      0.0,
+      1.7999999999999998
+     ]
+    }
+   },
+   "qwen_2wiki": {
+    "status": {
+     "changed": 20,
+     "same": 476,
+     "undetermined:arbiter": 4
+    },
+    "full": {
+     "em_logbook": 62.0,
+     "em_ablation": 61.4,
+     "delta": -0.6,
+     "ci": [
+      -3.0,
+      1.7999999999999998
+     ],
+     "b_w": [
+      16,
+      19
+     ],
+     "p_mcnemar": 0.7358788008568808,
+     "delta_if_undetermined_all_right": 0.0,
+     "delta_if_undetermined_all_wrong": -0.8,
+     "p_holm": 1.0
+    },
+    "chain": {
+     "em_logbook": 62.6,
+     "em_ablation": 62.6,
+     "delta": 0.0,
+     "ci": [
+      -2.4,
+      2.4
+     ],
+     "b_w": [
+      18,
+      18
+     ],
+     "p_mcnemar": 1.0,
+     "delta_if_undetermined_all_right": 0.8,
+     "delta_if_undetermined_all_wrong": 0.0,
+     "p_holm": 1.0
+    },
+    "prompt_tokens_mean_determined": {
+     "logbook": 13979.423387096775,
+     "ablation": 13326.239919354839
+    },
+    "full_vs_hidden_status": {
+     "delta": -0.2,
+     "ci": [
+      -0.6,
+      0.0
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+  "dataset": "2wiki",
+  "sample": "benchmark500",
+  "source_split": "dev",
+  "source_file": "datasets/2wiki/dev.json",
+  "source_sha256": "21b0a6ffef454f887b5a7a6115db443d3476e99fefeb05d4c5fb73be01582554",
+  "dev_questions": 12576,
+  "excluded": {
+    "ircot_demonstration": 0,
+    "in_an_earlier_sample": 4368
+  },
+  "excluded_samples": [
+    "dev1000",
+    "dev1000b",
+    "dev1000c",
+    "ircot500",
+    "confirm500",
+    "fresh500",
+    "final500"
+  ],
+  "n": 500,
+  "stratify_by": "type",
+  "quotas": {
+    "bridge_comparison": 109,
+    "compositional": 208,
+    "comparison": 121,
+    "inference": 62
+  },
+  "seeds": {
+    "bridge_comparison": "42|2wiki|benchmark500|bridge_comparison",
+    "comparison": "42|2wiki|benchmark500|comparison",
+    "compositional": "42|2wiki|benchmark500|compositional",
+    "inference": "42|2wiki|benchmark500|inference"
+  },
+  "sha256": "dd4beab51bcaedcc19b842857be9b6dde0d38b568374cf8bcb830e2f7f6fd0b6",
+  "sealed": "question_ids only; not to be read before the decisive test of engine v9",
+  "created_at": "2026-11-27T18:21:28+07:00"
+}

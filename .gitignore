@@ -1,0 +1,16 @@
+# Data and run outputs: downloaded or rebuilt, never committed
+/datasets
+/data
+/outputs
+/runs
+/logs/
+baselines/shared/downloads
+baselines/*/upstream/
+baselines/*/env/
+baselines/ircot/work/
+baselines/ircot/tokenizer/*/*
+!baselines/ircot/tokenizer/*/conversion.json
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

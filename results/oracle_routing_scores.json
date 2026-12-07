@@ -1,0 +1,526 @@
+{
+ "note": "written by analysis/score_oracle_routing.py; amendment 7, post-lock, descriptive; oracle numbers are upper bounds, not systems",
+ "cells": {
+  "llama_musique": {
+   "pools": {
+    "main": [
+     "no retrieval",
+     "TASR",
+     "Iter-RetGen",
+     "FLARE",
+     "IRCoT"
+    ],
+    "all": [
+     "no retrieval",
+     "TASR",
+     "Iter-RetGen",
+     "FLARE",
+     "IRCoT",
+     "fixed-k=2",
+     "fixed-k=4",
+     "plain Self-Ask"
+    ]
+   },
+   "em": {
+    "no retrieval": 7.4,
+    "TASR": 7.8,
+    "Iter-RetGen": 27.6,
+    "FLARE": 31.8,
+    "IRCoT": 29.8,
+    "fixed-k=2": 24.2,
+    "fixed-k=4": 14.6,
+    "plain Self-Ask": 27.4,
+    "Logbook": 31.2
+   },
+   "best_single_main": [
+    "FLARE",
+    31.8
+   ],
+   "best_single_all": [
+    "FLARE",
+    31.8
+   ],
+   "oracle_main": 46.8,
+   "oracle_all": 56.2,
+   "oracle_main_plus_logbook": 52.4,
+   "oracle_all_plus_logbook": 58.8,
+   "logbook_share_of_oracle_main": 54.7008547008547,
+   "logbook_share_of_oracle_all": 50.88967971530249,
+   "only_logbook_vs_all": 13,
+   "baselines_right_logbook_wrong_all": 138,
+   "only_logbook_vs_main": 28,
+   "baselines_right_logbook_wrong_main": 106,
+   "nobody": 206,
+   "only_this_system": {
+    "no retrieval": 3,
+    "TASR": 4,
+    "Iter-RetGen": 6,
+    "FLARE": 19,
+    "IRCoT": 10,
+    "fixed-k=2": 3,
+    "fixed-k=4": 7,
+    "plain Self-Ask": 8,
+    "Logbook": 13
+   },
+   "logbook_branch_oracle": 37.0,
+   "logbook_one_pass": 20.8,
+   "logbook_chain": 28.2,
+   "by_type": {
+    "2 hops": {
+     "n": 259,
+     "logbook": 39.38223938223938,
+     "oracle_main": 56.75675675675676,
+     "oracle_all": 68.33976833976834,
+     "best_single": {
+      "no retrieval": 8.88030888030888,
+      "TASR": 8.88030888030888,
+      "Iter-RetGen": 38.61003861003861,
+      "FLARE": 42.47104247104247,
+      "IRCoT": 37.83783783783784,
+      "fixed-k=2": 39.76833976833977,
+      "fixed-k=4": 17.76061776061776,
+      "plain Self-Ask": 38.61003861003861
+     },
+     "oracle_all_plus_logbook": 69.88416988416988
+    },
+    "3 hops": {
+     "n": 157,
+     "logbook": 24.840764331210192,
+     "oracle_main": 42.038216560509554,
+     "oracle_all": 50.318471337579616,
+     "best_single": {
+      "no retrieval": 4.45859872611465,
+      "TASR": 7.643312101910828,
+      "Iter-RetGen": 20.38216560509554,
+      "FLARE": 23.56687898089172,
+      "IRCoT": 26.751592356687897,
+      "fixed-k=2": 10.19108280254777,
+      "fixed-k=4": 13.375796178343949,
+      "plain Self-Ask": 20.38216560509554
+     },
+     "oracle_all_plus_logbook": 54.77707006369427
+    },
+    "4 hops": {
+     "n": 84,
+     "logbook": 17.857142857142858,
+     "oracle_main": 25.0,
+     "oracle_all": 29.761904761904763,
+     "best_single": {
+      "no retrieval": 8.333333333333334,
+      "TASR": 4.761904761904762,
+      "Iter-RetGen": 7.142857142857143,
+      "FLARE": 14.285714285714286,
+      "IRCoT": 10.714285714285714,
+      "fixed-k=2": 2.380952380952381,
+      "fixed-k=4": 7.142857142857143,
+      "plain Self-Ask": 5.9523809523809526
+     },
+     "oracle_all_plus_logbook": 32.142857142857146
+    }
+   }
+  },
+  "llama_2wiki": {
+   "pools": {
+    "main": [
+     "no retrieval",
+     "TASR",
+     "Iter-RetGen",
+     "FLARE",
+     "IRCoT"
+    ],
+    "all": [
+     "no retrieval",
+     "TASR",
+     "Iter-RetGen",
+     "FLARE",
+     "IRCoT",
+     "fixed-k=2",
+     "fixed-k=4",
+     "plain Self-Ask"
+    ]
+   },
+   "em": {
+    "no retrieval": 28.6,
+    "TASR": 30.6,
+    "Iter-RetGen": 60.8,
+    "FLARE": 63.6,
+    "IRCoT": 68.2,
+    "fixed-k=2": 58.4,
+    "fixed-k=4": 46.0,
+    "plain Self-Ask": 57.0,
+    "Logbook": 68.4
+   },
+   "best_single_main": [
+    "IRCoT",
+    68.2
+   ],
+   "best_single_all": [
+    "IRCoT",
+    68.2
+   ],
+   "oracle_main": 84.6,
+   "oracle_all": 88.2,
+   "oracle_main_plus_logbook": 87.4,
+   "oracle_all_plus_logbook": 89.6,
+   "logbook_share_of_oracle_main": 77.54137115839244,
+   "logbook_share_of_oracle_all": 75.96371882086167,
+   "only_logbook_vs_all": 7,
+   "baselines_right_logbook_wrong_all": 106,
+   "only_logbook_vs_main": 14,
+   "baselines_right_logbook_wrong_main": 95,
+   "nobody": 52,
+   "only_this_system": {
+    "no retrieval": 2,
+    "TASR": 3,
+    "Iter-RetGen": 6,
+    "FLARE": 7,
+    "IRCoT": 3,
+    "fixed-k=2": 1,
+    "fixed-k=4": 3,
+    "plain Self-Ask": 1,
+    "Logbook": 7
+   },
+   "logbook_branch_oracle": 74.2,
+   "logbook_one_pass": 44.6,
+   "logbook_chain": 66.2,
+   "by_type": {
+    "bridge_comparison": {
+     "n": 109,
+     "logbook": 77.06422018348624,
+     "oracle_main": 95.41284403669725,
+     "oracle_all": 96.3302752293578,
+     "best_single": {
+      "no retrieval": 45.87155963302752,
+      "TASR": 39.44954128440367,
+      "Iter-RetGen": 71.55963302752293,
+      "FLARE": 73.39449541284404,
+      "IRCoT": 84.40366972477064,
+      "fixed-k=2": 54.12844036697248,
+      "fixed-k=4": 58.71559633027523,
+      "plain Self-Ask": 59.63302752293578
+     },
+     "oracle_all_plus_logbook": 97.24770642201835
+    },
+    "comparison": {
+     "n": 121,
+     "logbook": 80.99173553719008,
+     "oracle_main": 99.17355371900827,
+     "oracle_all": 100.0,
+     "best_single": {
+      "no retrieval": 52.892561983471076,
+      "TASR": 61.98347107438016,
+      "Iter-RetGen": 88.4297520661157,
+      "FLARE": 80.99173553719008,
+      "IRCoT": 85.9504132231405,
+      "fixed-k=2": 72.72727272727273,
+      "fixed-k=4": 73.55371900826447,
+      "plain Self-Ask": 72.72727272727273
+     },
+     "oracle_all_plus_logbook": 100.0
+    },
+    "compositional": {
+     "n": 208,
+     "logbook": 58.65384615384615,
+     "oracle_main": 72.11538461538461,
+     "oracle_all": 77.40384615384616,
+     "best_single": {
+      "no retrieval": 13.461538461538462,
+      "TASR": 13.942307692307692,
+      "Iter-RetGen": 45.67307692307692,
+      "FLARE": 51.92307692307692,
+      "IRCoT": 50.96153846153846,
+      "fixed-k=2": 51.92307692307692,
+      "fixed-k=4": 32.69230769230769,
+      "plain Self-Ask": 50.96153846153846
+     },
+     "oracle_all_plus_logbook": 79.8076923076923
+    },
+    "inference": {
+     "n": 62,
+     "logbook": 61.29032258064516,
+     "oracle_main": 79.03225806451613,
+     "oracle_all": 87.09677419354838,
+     "best_single": {
+      "no retrieval": 1.6129032258064515,
+      "TASR": 9.67741935483871,
+      "Iter-RetGen": 38.70967741935484,
+      "FLARE": 51.61290322580645,
+      "IRCoT": 62.903225806451616,
+      "fixed-k=2": 59.67741935483871,
+      "fixed-k=4": 14.516129032258064,
+      "plain Self-Ask": 41.935483870967744
+     },
+     "oracle_all_plus_logbook": 88.70967741935483
+    }
+   }
+  },
+  "qwen_musique": {
+   "pools": {
+    "main": [
+     "no retrieval",
+     "TASR",
+     "Iter-RetGen",
+     "FLARE",
+     "IRCoT",
+     "Search-R1"
+    ],
+    "all": [
+     "no retrieval",
+     "TASR",
+     "Iter-RetGen",
+     "FLARE",
+     "IRCoT",
+     "Search-R1",
+     "fixed-k=2",
+     "fixed-k=4",
+     "plain Self-Ask"
+    ]
+   },
+   "em": {
+    "no retrieval": 3.8,
+    "TASR": 8.0,
+    "Iter-RetGen": 17.4,
+    "FLARE": 18.0,
+    "IRCoT": 19.2,
+    "Search-R1": 28.4,
+    "fixed-k=2": 11.6,
+    "fixed-k=4": 12.6,
+    "plain Self-Ask": 14.6,
+    "Logbook": 32.4
+   },
+   "best_single_main": [
+    "Search-R1",
+    28.4
+   ],
+   "best_single_all": [
+    "Search-R1",
+    28.4
+   ],
+   "oracle_main": 42.6,
+   "oracle_all": 47.2,
+   "oracle_main_plus_logbook": 51.0,
+   "oracle_all_plus_logbook": 53.2,
+   "logbook_share_of_oracle_main": 56.33802816901409,
+   "logbook_share_of_oracle_all": 55.932203389830505,
+   "only_logbook_vs_all": 30,
+   "baselines_right_logbook_wrong_all": 104,
+   "only_logbook_vs_main": 42,
+   "baselines_right_logbook_wrong_main": 93,
+   "nobody": 234,
+   "only_this_system": {
+    "no retrieval": 2,
+    "TASR": 3,
+    "Iter-RetGen": 7,
+    "FLARE": 4,
+    "IRCoT": 5,
+    "Search-R1": 23,
+    "fixed-k=2": 0,
+    "fixed-k=4": 2,
+    "plain Self-Ask": 2,
+    "Logbook": 30
+   },
+   "logbook_branch_oracle": 35.4,
+   "logbook_one_pass": 16.0,
+   "logbook_chain": 29.8,
+   "by_type": {
+    "2 hops": {
+     "n": 259,
+     "logbook": 38.22393822393823,
+     "oracle_main": 50.19305019305019,
+     "oracle_all": 54.44015444015444,
+     "best_single": {
+      "no retrieval": 5.405405405405405,
+      "TASR": 6.94980694980695,
+      "Iter-RetGen": 22.00772200772201,
+      "FLARE": 23.93822393822394,
+      "IRCoT": 24.71042471042471,
+      "Search-R1": 35.52123552123552,
+      "fixed-k=2": 17.374517374517374,
+      "fixed-k=4": 15.83011583011583,
+      "plain Self-Ask": 18.53281853281853
+     },
+     "oracle_all_plus_logbook": 61.003861003861005
+    },
+    "3 hops": {
+     "n": 157,
+     "logbook": 33.75796178343949,
+     "oracle_main": 43.31210191082803,
+     "oracle_all": 50.318471337579616,
+     "best_single": {
+      "no retrieval": 1.910828025477707,
+      "TASR": 10.828025477707007,
+      "Iter-RetGen": 15.92356687898089,
+      "FLARE": 15.92356687898089,
+      "IRCoT": 15.286624203821656,
+      "Search-R1": 26.11464968152866,
+      "fixed-k=2": 8.280254777070065,
+      "fixed-k=4": 13.375796178343949,
+      "plain Self-Ask": 14.012738853503185
+     },
+     "oracle_all_plus_logbook": 57.32484076433121
+    },
+    "4 hops": {
+     "n": 84,
+     "logbook": 11.904761904761905,
+     "oracle_main": 17.857142857142858,
+     "oracle_all": 19.047619047619047,
+     "best_single": {
+      "no retrieval": 2.380952380952381,
+      "TASR": 5.9523809523809526,
+      "Iter-RetGen": 5.9523809523809526,
+      "FLARE": 3.5714285714285716,
+      "IRCoT": 9.523809523809524,
+      "Search-R1": 10.714285714285714,
+      "fixed-k=2": 0.0,
+      "fixed-k=4": 1.1904761904761905,
+      "plain Self-Ask": 3.5714285714285716
+     },
+     "oracle_all_plus_logbook": 21.428571428571427
+    }
+   }
+  },
+  "qwen_2wiki": {
+   "pools": {
+    "main": [
+     "no retrieval",
+     "TASR",
+     "Iter-RetGen",
+     "FLARE",
+     "IRCoT",
+     "Search-R1"
+    ],
+    "all": [
+     "no retrieval",
+     "TASR",
+     "Iter-RetGen",
+     "FLARE",
+     "IRCoT",
+     "Search-R1",
+     "fixed-k=2",
+     "fixed-k=4",
+     "plain Self-Ask"
+    ]
+   },
+   "em": {
+    "no retrieval": 25.2,
+    "TASR": 33.0,
+    "Iter-RetGen": 43.2,
+    "FLARE": 50.4,
+    "IRCoT": 59.6,
+    "Search-R1": 59.6,
+    "fixed-k=2": 34.2,
+    "fixed-k=4": 28.0,
+    "plain Self-Ask": 40.2,
+    "Logbook": 62.0
+   },
+   "best_single_main": [
+    "IRCoT",
+    59.6
+   ],
+   "best_single_all": [
+    "IRCoT",
+    59.6
+   ],
+   "oracle_main": 82.6,
+   "oracle_all": 85.0,
+   "oracle_main_plus_logbook": 84.6,
+   "oracle_all_plus_logbook": 86.0,
+   "logbook_share_of_oracle_main": 72.63922518159806,
+   "logbook_share_of_oracle_all": 71.76470588235294,
+   "only_logbook_vs_all": 5,
+   "baselines_right_logbook_wrong_all": 120,
+   "only_logbook_vs_main": 10,
+   "baselines_right_logbook_wrong_main": 113,
+   "nobody": 70,
+   "only_this_system": {
+    "no retrieval": 5,
+    "TASR": 2,
+    "Iter-RetGen": 5,
+    "FLARE": 1,
+    "IRCoT": 10,
+    "Search-R1": 9,
+    "fixed-k=2": 2,
+    "fixed-k=4": 1,
+    "plain Self-Ask": 0,
+    "Logbook": 5
+   },
+   "logbook_branch_oracle": 67.8,
+   "logbook_one_pass": 30.4,
+   "logbook_chain": 62.6,
+   "by_type": {
+    "bridge_comparison": {
+     "n": 109,
+     "logbook": 78.89908256880734,
+     "oracle_main": 97.24770642201835,
+     "oracle_all": 98.1651376146789,
+     "best_single": {
+      "no retrieval": 43.11926605504587,
+      "TASR": 45.87155963302752,
+      "Iter-RetGen": 19.26605504587156,
+      "FLARE": 59.63302752293578,
+      "IRCoT": 80.73394495412845,
+      "Search-R1": 60.55045871559633,
+      "fixed-k=2": 15.596330275229358,
+      "fixed-k=4": 44.95412844036697,
+      "plain Self-Ask": 44.03669724770642
+     },
+     "oracle_all_plus_logbook": 98.1651376146789
+    },
+    "comparison": {
+     "n": 121,
+     "logbook": 75.20661157024793,
+     "oracle_main": 99.17355371900827,
+     "oracle_all": 99.17355371900827,
+     "best_single": {
+      "no retrieval": 47.93388429752066,
+      "TASR": 69.42148760330579,
+      "Iter-RetGen": 80.16528925619835,
+      "FLARE": 76.85950413223141,
+      "IRCoT": 83.47107438016529,
+      "Search-R1": 83.47107438016529,
+      "fixed-k=2": 44.62809917355372,
+      "fixed-k=4": 30.578512396694215,
+      "plain Self-Ask": 43.80165289256198
+     },
+     "oracle_all_plus_logbook": 99.17355371900827
+    },
+    "compositional": {
+     "n": 208,
+     "logbook": 54.80769230769231,
+     "oracle_main": 71.63461538461539,
+     "oracle_all": 74.51923076923077,
+     "best_single": {
+      "no retrieval": 10.096153846153847,
+      "TASR": 12.01923076923077,
+      "Iter-RetGen": 37.5,
+      "FLARE": 35.57692307692308,
+      "IRCoT": 43.75,
+      "Search-R1": 55.76923076923077,
+      "fixed-k=2": 35.09615384615385,
+      "fixed-k=4": 24.03846153846154,
+      "plain Self-Ask": 35.57692307692308
+     },
+     "oracle_all_plus_logbook": 75.96153846153847
+    },
+    "inference": {
+     "n": 62,
+     "logbook": 30.64516129032258,
+     "oracle_main": 61.29032258064516,
+     "oracle_all": 69.35483870967742,
+     "best_single": {
+      "no retrieval": 0.0,
+      "TASR": 9.67741935483871,
+      "Iter-RetGen": 32.25806451612903,
+      "FLARE": 32.25806451612903,
+      "IRCoT": 29.032258064516128,
+      "Search-R1": 24.193548387096776,
+      "fixed-k=2": 43.54838709677419,
+      "fixed-k=4": 6.451612903225806,
+      "plain Self-Ask": 41.935483870967744
+     },
+     "oracle_all_plus_logbook": 72.58064516129032
+    }
+   }
+  }
+ }
+}
