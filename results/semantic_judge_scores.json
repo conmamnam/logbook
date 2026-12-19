@@ -1,0 +1,200 @@
+{
+ "note": "written by analysis/semantic_judge/score_semantic_judge.py; do not edit by hand",
+ "verdicts_sha256": "da46eb0e8c999fe1b9c054eecb3334a16defe5ebf5975c010619f3d2348e2f4c",
+ "cells": {
+  "llama_musique": {
+   "No retrieval": {
+    "em": 7.4,
+    "judged": 10.4
+   },
+   "TASR": {
+    "em": 7.8,
+    "judged": 12.0
+   },
+   "Iter-RetGen": {
+    "em": 27.6,
+    "judged": 34.8
+   },
+   "FLARE": {
+    "em": 31.8,
+    "judged": 37.4
+   },
+   "Self-Ask": {
+    "em": 27.4,
+    "judged": 35.2
+   },
+   "IRCoT": {
+    "em": 29.8,
+    "judged": 37.2
+   },
+   "Logbook": {
+    "em": 31.2,
+    "judged": 38.8
+   },
+   "Logbook_minus_IRCoT_em": {
+    "diff": 1.4,
+    "lo": -2.8,
+    "hi": 5.8
+   },
+   "Logbook_minus_IRCoT_judged": {
+    "diff": 1.6,
+    "lo": -3.0,
+    "hi": 6.2
+   }
+  },
+  "llama_2wiki": {
+   "No retrieval": {
+    "em": 28.6,
+    "judged": 29.8
+   },
+   "TASR": {
+    "em": 30.6,
+    "judged": 35.0
+   },
+   "Iter-RetGen": {
+    "em": 60.8,
+    "judged": 70.0
+   },
+   "FLARE": {
+    "em": 63.6,
+    "judged": 71.2
+   },
+   "Self-Ask": {
+    "em": 57.0,
+    "judged": 62.8
+   },
+   "IRCoT": {
+    "em": 68.2,
+    "judged": 76.6
+   },
+   "Logbook": {
+    "em": 68.4,
+    "judged": 74.2
+   },
+   "Logbook_minus_IRCoT_em": {
+    "diff": 0.2,
+    "lo": -4.0,
+    "hi": 4.4
+   },
+   "Logbook_minus_IRCoT_judged": {
+    "diff": -2.4,
+    "lo": -6.4,
+    "hi": 1.8
+   }
+  },
+  "qwen_musique": {
+   "No retrieval": {
+    "em": 3.8,
+    "judged": 6.8
+   },
+   "TASR": {
+    "em": 8.0,
+    "judged": 11.2
+   },
+   "Iter-RetGen": {
+    "em": 17.4,
+    "judged": 23.4
+   },
+   "FLARE": {
+    "em": 18.0,
+    "judged": 25.6
+   },
+   "Search-R1": {
+    "em": 28.4,
+    "judged": 34.0
+   },
+   "Self-Ask": {
+    "em": 14.6,
+    "judged": 26.0
+   },
+   "IRCoT": {
+    "em": 19.2,
+    "judged": 31.2
+   },
+   "Logbook": {
+    "em": 32.4,
+    "judged": 43.8
+   },
+   "Logbook_minus_IRCoT_em": {
+    "diff": 13.2,
+    "lo": 9.0,
+    "hi": 17.6
+   },
+   "Logbook_minus_IRCoT_judged": {
+    "diff": 12.6,
+    "lo": 7.8,
+    "hi": 17.6
+   }
+  },
+  "qwen_2wiki": {
+   "No retrieval": {
+    "em": 25.2,
+    "judged": 26.8
+   },
+   "TASR": {
+    "em": 33.0,
+    "judged": 35.2
+   },
+   "Iter-RetGen": {
+    "em": 43.2,
+    "judged": 50.2
+   },
+   "FLARE": {
+    "em": 50.4,
+    "judged": 59.0
+   },
+   "Search-R1": {
+    "em": 59.6,
+    "judged": 66.2
+   },
+   "Self-Ask": {
+    "em": 40.2,
+    "judged": 59.0
+   },
+   "IRCoT": {
+    "em": 59.6,
+    "judged": 67.8
+   },
+   "Logbook": {
+    "em": 62.0,
+    "judged": 71.6
+   },
+   "Logbook_minus_IRCoT_em": {
+    "diff": 2.4,
+    "lo": -2.2,
+    "hi": 7.0
+   },
+   "Logbook_minus_IRCoT_judged": {
+    "diff": 3.8,
+    "lo": -1.0,
+    "hi": 8.4
+   }
+  }
+ },
+ "human_validation": {
+  "verdict": {
+   "n": 200,
+   "agreement": 0.99,
+   "kappa": 0.9526515151515151
+  },
+  "scored_outcome": {
+   "n": 200,
+   "agreement": 0.98,
+   "kappa": 0.9017681728880156
+  },
+  "gold_questionable_flag": {
+   "n": 200,
+   "agreement": 0.495,
+   "kappa": 0.0672330993719985
+  }
+ },
+ "stability": {
+  "n": 100,
+  "agreement": 1.0,
+  "kappa": 1.0
+ },
+ "consistency": {
+  "groups_same_gold_same_answer": 508,
+  "groups_with_mixed_verdicts": 5
+ }
+}

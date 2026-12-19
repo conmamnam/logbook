@@ -1,0 +1,29 @@
+# MuSiQue (Answerable release): describes the shape of the data only, no research parameters.
+
+[dataset]
+name = "musique"
+setting = "answerable"         # each question comes with up to 20 paragraphs (supporting + distractor); evidence is scored per paragraph
+collection = "musique_answerable_sentences"
+adapter = "musique"
+
+[ids]
+# The original id encodes the number of hops and the structure (e.g. "3hop1__..."), so a hash is used.
+scheme = "hash"
+
+[splits.dev]
+file = "datasets/musique/musique_ans_v1.0_dev.jsonl"
+sha256 = "15fa63794d18a94ce12411aca6e2327e65b6e83b0b1490efab3f1962e48abf3b"
+
+[splits.tuning]
+file = "datasets/musique/musique_ans_v1.0_train_tuning_1000.jsonl"
+sha256 = "c25f31fb91cbc50b62848f100e95f0bb603181dffcb6b9a399aa4a40cd912c1d"
+
+[splits.train]
+file = "datasets/musique/musique_ans_v1.0_train.jsonl"
+sha256 = "83a75b1e11e4e9bb8f8308e72ac40ca617ae4431b3a0d955b61cab259248490a"
+
+[tuning]
+source = "datasets/musique/musique_ans_v1.0_train.jsonl"
+source_sha256 = "83a75b1e11e4e9bb8f8308e72ac40ca617ae4431b3a0d955b61cab259248490a"
+n = 1000
+stratify_by = "type"           # number of hops and structure (id prefix), in exactly the proportions of dev

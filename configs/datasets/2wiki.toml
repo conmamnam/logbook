@@ -1,0 +1,26 @@
+# 2WikiMultihopQA (data_ids release): describes the shape of the data only, no research parameters.
+
+[dataset]
+name = "2wiki"
+setting = "distractor"
+collection = "2wiki_distractor_sentences"
+adapter = "2wiki"
+
+[ids]
+# The original id is a version-1 UUID: its node part splits exactly by question family (bridge / comparison)
+# and its time part reveals the question type, so a hash is used.
+scheme = "hash"
+
+[splits.dev]
+file = "datasets/2wiki/dev.json"
+sha256 = "21b0a6ffef454f887b5a7a6115db443d3476e99fefeb05d4c5fb73be01582554"
+
+[splits.tuning]
+file = "datasets/2wiki/train_tuning_1000.json"
+sha256 = "9f2323f46c6d66176febc471a55e7bd05b3924b0c1d08bd956c70bf8cb5ad2a5"
+
+[tuning]
+source = "datasets/2wiki/train.json"
+source_sha256 = "318a619fc0bafc410173dedc85c254b52e088bc54616f1f4913c39b9ffde9273"
+n = 1000
+stratify_by = "type"           # in exactly the question-type proportions of dev

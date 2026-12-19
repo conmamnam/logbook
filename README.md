@@ -55,6 +55,7 @@ key by key. All 43 engine runs (21,500 questions) are identical, and every run's
 | EM by recorded status and agreement | `signal_scores.json` | `score_signal.py` |
 | Qwen2.5-7B vs 14B | `ircot_qwen14_scores.json`, `scale14_scores.json` | `score_ircot_qwen14.py`, `score_scale14.py` |
 | Routes, early-exit curve, chain behaviour | `report_numbers_v9.json` | `report_numbers_v9.py` |
+| Accuracy judged by meaning, its validation and stability (appendix) | `semantic_judge_scores.json` | `semantic_judge/collect.py`, `semantic_judge/score_semantic_judge.py` (data and rubric in `analysis/semantic_judge/`) |
 | Code check: every engine run rebuilt from its trace | `replay_engine.json` | `replay_engine.py` |
 | Oracle routing over the baselines, strict scoring without aliases (extra analyses, not in the paper) | `oracle_routing_scores.json`, `strict_scores.json` | `score_oracle_routing.py`, `score_strict.py` |
 

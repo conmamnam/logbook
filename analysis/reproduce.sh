@@ -23,4 +23,6 @@ run analysis/score_signal.py                                              # EM b
 run analysis/report_numbers_v9.py                                         # routes, tau curve, Self-Ask behaviour
 run analysis/score_oracle_routing.py                                      # oracle routing over the baselines (thesis)
 run analysis/score_strict.py                                              # strict scoring without aliases (thesis)
+run analysis/semantic_judge/collect.py                                    # answers of the main-table systems, blinded items
+run analysis/semantic_judge/score_semantic_judge.py                       # accuracy judged by meaning (appendix)
 echo "done: results/*.json"
